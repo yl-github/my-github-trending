@@ -4,7 +4,7 @@
     "name": "VIctory-NVIDIA",
     "full_name": "trustno1-coder/VIctory-NVIDIA",
     "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
-    "stars": 9782,
+    "stars": 11287,
     "language": "Rust",
     "html_url": "https://github.com/trustno1-coder/VIctory-NVIDIA"
   },
@@ -13,16 +13,16 @@
     "name": "llm.asm",
     "full_name": "alesha-pro/llm.asm",
     "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-    "stars": 3828,
-    "language": "Python",
+    "stars": 4453,
+    "language": "Assembly",
     "html_url": "https://github.com/alesha-pro/llm.asm"
   },
   {
     "id": 1471624301,
     "name": "opengame",
     "full_name": "nexu-io/opengame",
-    "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D games, playable ads & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
-    "stars": 3797,
+    "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+    "stars": 4428,
     "language": "TypeScript",
     "html_url": "https://github.com/nexu-io/opengame"
   },
@@ -31,34 +31,43 @@
     "name": "Reloc",
     "full_name": "Reukix/Reloc",
     "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
-    "stars": 3621,
+    "stars": 4411,
     "language": "Swift",
     "html_url": "https://github.com/Reukix/Reloc"
-  },
-  {
-    "id": 1470579726,
-    "name": "victory-fork",
-    "full_name": "fxceless/victory-fork",
-    "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
-    "stars": 3397,
-    "language": "Rust",
-    "html_url": "https://github.com/fxceless/victory-fork"
   },
   {
     "id": 1473500322,
     "name": "f-ck_data_brokers",
     "full_name": "gary23w/f-ck_data_brokers",
     "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-    "stars": 2337,
+    "stars": 3461,
     "language": "Python",
     "html_url": "https://github.com/gary23w/f-ck_data_brokers"
+  },
+  {
+    "id": 1474889702,
+    "name": "nvdriver",
+    "full_name": "QuixiAI/nvdriver",
+    "description": null,
+    "stars": 2889,
+    "language": "Rust",
+    "html_url": "https://github.com/QuixiAI/nvdriver"
+  },
+  {
+    "id": 1473688332,
+    "name": "foxhound",
+    "full_name": "readmet3xt-lab/foxhound",
+    "description": "Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, native 1440p on the Series X profile, fewer stalls. Bring your own copy of the title.",
+    "stars": 2343,
+    "language": "Rust",
+    "html_url": "https://github.com/readmet3xt-lab/foxhound"
   },
   {
     "id": 1474596017,
     "name": "windows-mica-backdrop-customizer",
     "full_name": "Leaf82770/windows-mica-backdrop-customizer",
     "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
-    "stars": 1875,
+    "stars": 2134,
     "language": "C#",
     "html_url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer"
   },
@@ -67,34 +76,16 @@
     "name": "windows-pdf-editor",
     "full_name": "quartzdev666/windows-pdf-editor",
     "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
-    "stars": 1835,
+    "stars": 2114,
     "language": "Python",
     "html_url": "https://github.com/quartzdev666/windows-pdf-editor"
-  },
-  {
-    "id": 1474601482,
-    "name": "windows-clipboard-sync-manager",
-    "full_name": "Codelab781/windows-clipboard-sync-manager",
-    "description": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.",
-    "stars": 1810,
-    "language": "C#",
-    "html_url": "https://github.com/Codelab781/windows-clipboard-sync-manager"
-  },
-  {
-    "id": 1469938415,
-    "name": "ScarlettPort",
-    "full_name": "ZigZagBoi1/ScarlettPort",
-    "description": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
-    "stars": 1749,
-    "language": "Rust",
-    "html_url": "https://github.com/ZigZagBoi1/ScarlettPort"
   },
   {
     "id": 1474586742,
     "name": "windows-keyboard-manager",
     "full_name": "hollow-445/windows-keyboard-manager",
     "description": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
-    "stars": 1739,
+    "stars": 2034,
     "language": "Haskell",
     "html_url": "https://github.com/hollow-445/windows-keyboard-manager"
   },
@@ -103,43 +94,34 @@
     "name": "windows-image-viewer",
     "full_name": "Quill400/windows-image-viewer",
     "description": "Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.",
-    "stars": 1702,
+    "stars": 2014,
     "language": "C++",
     "html_url": "https://github.com/Quill400/windows-image-viewer"
-  },
-  {
-    "id": 1474593596,
-    "name": "windows-explorer-blur-mica",
-    "full_name": "riveran0226/windows-explorer-blur-mica",
-    "description": "Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.",
-    "stars": 1645,
-    "language": "C++",
-    "html_url": "https://github.com/riveran0226/windows-explorer-blur-mica"
   },
   {
     "id": 1474599413,
     "name": "windows-mouse-keyboard-sharing-kvm",
     "full_name": "mist-8659/windows-mouse-keyboard-sharing-kvm",
     "description": "Free open-source KVM software to share one keyboard and mouse across multiple Windows, macOS and Linux computers.",
-    "stars": 1632,
+    "stars": 1982,
     "language": "C++",
     "html_url": "https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm"
   },
   {
-    "id": 1474584825,
-    "name": "gitdesk-windows",
-    "full_name": "flint63-code/gitdesk-windows",
-    "description": "Free open-source Git GUI client for Windows with visual commit history, branch management, SSH, Git LFS and more.",
-    "stars": 1511,
-    "language": "C#",
-    "html_url": "https://github.com/flint63-code/gitdesk-windows"
+    "id": 1474593596,
+    "name": "windows-explorer-blur-mica",
+    "full_name": "riveran0226/windows-explorer-blur-mica",
+    "description": "Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.",
+    "stars": 1948,
+    "language": "C++",
+    "html_url": "https://github.com/riveran0226/windows-explorer-blur-mica"
   },
   {
     "id": 1474611005,
     "name": "windows-video-downloader-gui",
     "full_name": "nocta1554/windows-video-downloader-gui",
     "description": "Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, powered by yt-dlp.",
-    "stars": 1412,
+    "stars": 1787,
     "language": "C++",
     "html_url": "https://github.com/nocta1554/windows-video-downloader-gui"
   },
@@ -148,35 +130,53 @@
     "name": "notebook-fan-control-windows",
     "full_name": "Loris-593/notebook-fan-control-windows",
     "description": "Free open-source Windows laptop fan control software with custom cooling profiles and notebook temperature management.",
-    "stars": 1386,
+    "stars": 1780,
     "language": "C#",
     "html_url": "https://github.com/Loris-593/notebook-fan-control-windows"
   },
   {
-    "id": 1474591563,
-    "name": "windows-dwm-blur-glass-customizer",
-    "full_name": "Riven-639/windows-dwm-blur-glass-customizer",
-    "description": "Free Windows 10 & 11 DWM customization tool for Aero, Acrylic, Mica, blur and transparent title bar effects.",
-    "stars": 1352,
-    "language": "C++",
-    "html_url": "https://github.com/Riven-639/windows-dwm-blur-glass-customizer"
+    "id": 1474605762,
+    "name": "windows-modern-media-player",
+    "full_name": "leaf7684/windows-modern-media-player",
+    "description": "Free open-source Windows media player with VLC playback, video streaming, subtitles and picture-in-picture.",
+    "stars": 1693,
+    "language": "C#",
+    "html_url": "https://github.com/leaf7684/windows-modern-media-player"
   },
   {
-    "id": 1473475459,
-    "name": "Captae",
-    "full_name": "sol1560/Captae",
-    "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-    "stars": 1313,
-    "language": "Rust",
-    "html_url": "https://github.com/sol1560/Captae"
+    "id": 1474588528,
+    "name": "waifu2x-image-upscaler-windows",
+    "full_name": "Red2076-arch/waifu2x-image-upscaler-windows",
+    "description": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
+    "stars": 1685,
+    "language": "C++",
+    "html_url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows"
   },
   {
     "id": 1474580438,
     "name": "windows-hardware-monitor",
     "full_name": "Ash793318/windows-hardware-monitor",
     "description": "Free open-source Windows hardware monitoring app for CPU, GPU, RAM, SSD temperatures, fan speeds and system performance.",
-    "stars": 1268,
+    "stars": 1679,
     "language": "C#",
     "html_url": "https://github.com/Ash793318/windows-hardware-monitor"
+  },
+  {
+    "id": 1473475459,
+    "name": "Captae",
+    "full_name": "sol1560/Captae",
+    "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+    "stars": 1631,
+    "language": "Rust",
+    "html_url": "https://github.com/sol1560/Captae"
+  },
+  {
+    "id": 1473445698,
+    "name": "tdl-next",
+    "full_name": "beautifulrem/tdl-next",
+    "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+    "stars": 1418,
+    "language": "Rust",
+    "html_url": "https://github.com/beautifulrem/tdl-next"
   }
 ]
