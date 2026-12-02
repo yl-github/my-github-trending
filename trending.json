@@ -1,182 +1,182 @@
 [
   {
-    "id": 1472451283,
-    "name": "VIctory-NVIDIA",
-    "full_name": "trustno1-coder/VIctory-NVIDIA",
-    "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
-    "stars": 11287,
+    "id": 1474889702,
+    "name": "nvdriver",
+    "full_name": "QuixiAI/nvdriver",
+    "description": null,
+    "stars": 5471,
     "language": "Rust",
-    "html_url": "https://github.com/trustno1-coder/VIctory-NVIDIA"
-  },
-  {
-    "id": 1471422729,
-    "name": "llm.asm",
-    "full_name": "alesha-pro/llm.asm",
-    "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-    "stars": 4453,
-    "language": "Assembly",
-    "html_url": "https://github.com/alesha-pro/llm.asm"
-  },
-  {
-    "id": 1471624301,
-    "name": "opengame",
-    "full_name": "nexu-io/opengame",
-    "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-    "stars": 4428,
-    "language": "TypeScript",
-    "html_url": "https://github.com/nexu-io/opengame"
-  },
-  {
-    "id": 1472124387,
-    "name": "Reloc",
-    "full_name": "Reukix/Reloc",
-    "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
-    "stars": 4411,
-    "language": "Swift",
-    "html_url": "https://github.com/Reukix/Reloc"
+    "html_url": "https://github.com/QuixiAI/nvdriver"
   },
   {
     "id": 1473500322,
     "name": "f-ck_data_brokers",
     "full_name": "gary23w/f-ck_data_brokers",
     "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-    "stars": 3461,
+    "stars": 4020,
     "language": "Python",
     "html_url": "https://github.com/gary23w/f-ck_data_brokers"
-  },
-  {
-    "id": 1474889702,
-    "name": "nvdriver",
-    "full_name": "QuixiAI/nvdriver",
-    "description": null,
-    "stars": 2889,
-    "language": "Rust",
-    "html_url": "https://github.com/QuixiAI/nvdriver"
   },
   {
     "id": 1473688332,
     "name": "foxhound",
     "full_name": "readmet3xt-lab/foxhound",
-    "description": "Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, native 1440p on the Series X profile, fewer stalls. Bring your own copy of the title.",
-    "stars": 2343,
+    "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
+    "stars": 3223,
     "language": "Rust",
     "html_url": "https://github.com/readmet3xt-lab/foxhound"
-  },
-  {
-    "id": 1474596017,
-    "name": "windows-mica-backdrop-customizer",
-    "full_name": "Leaf82770/windows-mica-backdrop-customizer",
-    "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
-    "stars": 2134,
-    "language": "C#",
-    "html_url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer"
-  },
-  {
-    "id": 1474578991,
-    "name": "windows-pdf-editor",
-    "full_name": "quartzdev666/windows-pdf-editor",
-    "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
-    "stars": 2114,
-    "language": "Python",
-    "html_url": "https://github.com/quartzdev666/windows-pdf-editor"
-  },
-  {
-    "id": 1474586742,
-    "name": "windows-keyboard-manager",
-    "full_name": "hollow-445/windows-keyboard-manager",
-    "description": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
-    "stars": 2034,
-    "language": "Haskell",
-    "html_url": "https://github.com/hollow-445/windows-keyboard-manager"
-  },
-  {
-    "id": 1474608806,
-    "name": "windows-image-viewer",
-    "full_name": "Quill400/windows-image-viewer",
-    "description": "Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.",
-    "stars": 2014,
-    "language": "C++",
-    "html_url": "https://github.com/Quill400/windows-image-viewer"
-  },
-  {
-    "id": 1474599413,
-    "name": "windows-mouse-keyboard-sharing-kvm",
-    "full_name": "mist-8659/windows-mouse-keyboard-sharing-kvm",
-    "description": "Free open-source KVM software to share one keyboard and mouse across multiple Windows, macOS and Linux computers.",
-    "stars": 1982,
-    "language": "C++",
-    "html_url": "https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm"
-  },
-  {
-    "id": 1474593596,
-    "name": "windows-explorer-blur-mica",
-    "full_name": "riveran0226/windows-explorer-blur-mica",
-    "description": "Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.",
-    "stars": 1948,
-    "language": "C++",
-    "html_url": "https://github.com/riveran0226/windows-explorer-blur-mica"
-  },
-  {
-    "id": 1474611005,
-    "name": "windows-video-downloader-gui",
-    "full_name": "nocta1554/windows-video-downloader-gui",
-    "description": "Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, powered by yt-dlp.",
-    "stars": 1787,
-    "language": "C++",
-    "html_url": "https://github.com/nocta1554/windows-video-downloader-gui"
-  },
-  {
-    "id": 1474581999,
-    "name": "notebook-fan-control-windows",
-    "full_name": "Loris-593/notebook-fan-control-windows",
-    "description": "Free open-source Windows laptop fan control software with custom cooling profiles and notebook temperature management.",
-    "stars": 1780,
-    "language": "C#",
-    "html_url": "https://github.com/Loris-593/notebook-fan-control-windows"
-  },
-  {
-    "id": 1474605762,
-    "name": "windows-modern-media-player",
-    "full_name": "leaf7684/windows-modern-media-player",
-    "description": "Free open-source Windows media player with VLC playback, video streaming, subtitles and picture-in-picture.",
-    "stars": 1693,
-    "language": "C#",
-    "html_url": "https://github.com/leaf7684/windows-modern-media-player"
-  },
-  {
-    "id": 1474588528,
-    "name": "waifu2x-image-upscaler-windows",
-    "full_name": "Red2076-arch/waifu2x-image-upscaler-windows",
-    "description": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
-    "stars": 1685,
-    "language": "C++",
-    "html_url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows"
-  },
-  {
-    "id": 1474580438,
-    "name": "windows-hardware-monitor",
-    "full_name": "Ash793318/windows-hardware-monitor",
-    "description": "Free open-source Windows hardware monitoring app for CPU, GPU, RAM, SSD temperatures, fan speeds and system performance.",
-    "stars": 1679,
-    "language": "C#",
-    "html_url": "https://github.com/Ash793318/windows-hardware-monitor"
   },
   {
     "id": 1473475459,
     "name": "Captae",
     "full_name": "sol1560/Captae",
     "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-    "stars": 1631,
+    "stars": 1767,
     "language": "Rust",
     "html_url": "https://github.com/sol1560/Captae"
+  },
+  {
+    "id": 1475466497,
+    "name": "Reims-Go",
+    "full_name": "Nwflower/Reims-Go",
+    "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+    "stars": 1751,
+    "language": "Go",
+    "html_url": "https://github.com/Nwflower/Reims-Go"
   },
   {
     "id": 1473445698,
     "name": "tdl-next",
     "full_name": "beautifulrem/tdl-next",
     "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
-    "stars": 1418,
+    "stars": 1738,
     "language": "Rust",
     "html_url": "https://github.com/beautifulrem/tdl-next"
+  },
+  {
+    "id": 1475098914,
+    "name": "VIctory-xmem",
+    "full_name": "lobomfz/VIctory-xmem",
+    "description": null,
+    "stars": 1474,
+    "language": "Rust",
+    "html_url": "https://github.com/lobomfz/VIctory-xmem"
+  },
+  {
+    "id": 1472898329,
+    "name": "cool_fox",
+    "full_name": "DoubleGhosty/cool_fox",
+    "description": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
+    "stars": 1273,
+    "language": "Rust",
+    "html_url": "https://github.com/DoubleGhosty/cool_fox"
+  },
+  {
+    "id": 1478103803,
+    "name": "ebti",
+    "full_name": "Wangdev0/ebti",
+    "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+    "stars": 1161,
+    "language": "TypeScript",
+    "html_url": "https://github.com/Wangdev0/ebti"
+  },
+  {
+    "id": 1474216799,
+    "name": "glsl-studies",
+    "full_name": "gokayfem/glsl-studies",
+    "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+    "stars": 1110,
+    "language": "GLSL",
+    "html_url": "https://github.com/gokayfem/glsl-studies"
+  },
+  {
+    "id": 1473898691,
+    "name": "VI-Patch",
+    "full_name": "ZiZc3/VI-Patch",
+    "description": "VI patches for PS5",
+    "stars": 1096,
+    "language": "C",
+    "html_url": "https://github.com/ZiZc3/VI-Patch"
+  },
+  {
+    "id": 1474496243,
+    "name": "jaxe",
+    "full_name": "eikkapine/jaxe",
+    "description": "jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.",
+    "stars": 975,
+    "language": "Rust",
+    "html_url": "https://github.com/eikkapine/jaxe"
+  },
+  {
+    "id": 1477246405,
+    "name": "kstuff-ng",
+    "full_name": "EchoStretch/kstuff-ng",
+    "description": null,
+    "stars": 959,
+    "language": "C",
+    "html_url": "https://github.com/EchoStretch/kstuff-ng"
+  },
+  {
+    "id": 1473835621,
+    "name": "vilauncher",
+    "full_name": "dazacode/vilauncher",
+    "description": "VILauncher: install, update and play community game projects. You bring your own game build.",
+    "stars": 923,
+    "language": "Rust",
+    "html_url": "https://github.com/dazacode/vilauncher"
+  },
+  {
+    "id": 1479234983,
+    "name": "uncensored-nsfw-ai-zh",
+    "full_name": "paipiange/uncensored-nsfw-ai-zh",
+    "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+    "stars": 787,
+    "language": "HTML",
+    "html_url": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
+  },
+  {
+    "id": 1476982138,
+    "name": "openaeo",
+    "full_name": "wespreadjam/openaeo",
+    "description": null,
+    "stars": 757,
+    "language": "Python",
+    "html_url": "https://github.com/wespreadjam/openaeo"
+  },
+  {
+    "id": 1477542128,
+    "name": "img-auto-parallax",
+    "full_name": "antfu/img-auto-parallax",
+    "description": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
+    "stars": 740,
+    "language": "TypeScript",
+    "html_url": "https://github.com/antfu/img-auto-parallax"
+  },
+  {
+    "id": 1473781940,
+    "name": "clara",
+    "full_name": "sherwinvishesh/clara",
+    "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+    "stars": 738,
+    "language": "TypeScript",
+    "html_url": "https://github.com/sherwinvishesh/clara"
+  },
+  {
+    "id": 1472887718,
+    "name": "ps5-fpsunlocker-gta6",
+    "full_name": "HSgod/ps5-fpsunlocker-gta6",
+    "description": "Unlock FPS, enable FrameGen and fix Weather on Vice City for jailbroken PS5, better than ever before [.elf]",
+    "stars": 690,
+    "language": "C",
+    "html_url": "https://github.com/HSgod/ps5-fpsunlocker-gta6"
+  },
+  {
+    "id": 1478410117,
+    "name": "nsp-box-emulator-x64",
+    "full_name": "stonemillkeystone33/nsp-box-emulator-x64",
+    "description": "NSP Box, NSP Box Download Free Windows x64, NSP Box Pro Portable Studio Setup, Nsp Box Emulator",
+    "stars": 653,
+    "language": "Python",
+    "html_url": "https://github.com/stonemillkeystone33/nsp-box-emulator-x64"
   }
 ]
