@@ -4,79 +4,52 @@
     "name": "nvdriver",
     "full_name": "QuixiAI/nvdriver",
     "description": null,
-    "stars": 5471,
+    "stars": 6307,
     "language": "Rust",
     "html_url": "https://github.com/QuixiAI/nvdriver"
   },
   {
-    "id": 1473500322,
-    "name": "f-ck_data_brokers",
-    "full_name": "gary23w/f-ck_data_brokers",
-    "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-    "stars": 4020,
-    "language": "Python",
-    "html_url": "https://github.com/gary23w/f-ck_data_brokers"
+    "id": 1481116531,
+    "name": "forma",
+    "full_name": "wrong-nebula/forma",
+    "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "stars": 4980,
+    "language": "Rust",
+    "html_url": "https://github.com/wrong-nebula/forma"
   },
   {
-    "id": 1473688332,
-    "name": "foxhound",
-    "full_name": "readmet3xt-lab/foxhound",
-    "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
-    "stars": 3223,
-    "language": "Rust",
-    "html_url": "https://github.com/readmet3xt-lab/foxhound"
-  },
-  {
-    "id": 1473475459,
-    "name": "Captae",
-    "full_name": "sol1560/Captae",
-    "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-    "stars": 1767,
-    "language": "Rust",
-    "html_url": "https://github.com/sol1560/Captae"
+    "id": 1480450111,
+    "name": "WSM",
+    "full_name": "mxhm11cr/WSM",
+    "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+    "stars": 2169,
+    "language": "C++",
+    "html_url": "https://github.com/mxhm11cr/WSM"
   },
   {
     "id": 1475466497,
     "name": "Reims-Go",
     "full_name": "Nwflower/Reims-Go",
     "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
-    "stars": 1751,
+    "stars": 2018,
     "language": "Go",
     "html_url": "https://github.com/Nwflower/Reims-Go"
-  },
-  {
-    "id": 1473445698,
-    "name": "tdl-next",
-    "full_name": "beautifulrem/tdl-next",
-    "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
-    "stars": 1738,
-    "language": "Rust",
-    "html_url": "https://github.com/beautifulrem/tdl-next"
   },
   {
     "id": 1475098914,
     "name": "VIctory-xmem",
     "full_name": "lobomfz/VIctory-xmem",
     "description": null,
-    "stars": 1474,
+    "stars": 1854,
     "language": "Rust",
     "html_url": "https://github.com/lobomfz/VIctory-xmem"
-  },
-  {
-    "id": 1472898329,
-    "name": "cool_fox",
-    "full_name": "DoubleGhosty/cool_fox",
-    "description": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
-    "stars": 1273,
-    "language": "Rust",
-    "html_url": "https://github.com/DoubleGhosty/cool_fox"
   },
   {
     "id": 1478103803,
     "name": "ebti",
     "full_name": "Wangdev0/ebti",
     "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
-    "stars": 1161,
+    "stars": 1160,
     "language": "TypeScript",
     "html_url": "https://github.com/Wangdev0/ebti"
   },
@@ -85,7 +58,7 @@
     "name": "glsl-studies",
     "full_name": "gokayfem/glsl-studies",
     "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
-    "stars": 1110,
+    "stars": 1155,
     "language": "GLSL",
     "html_url": "https://github.com/gokayfem/glsl-studies"
   },
@@ -94,7 +67,7 @@
     "name": "VI-Patch",
     "full_name": "ZiZc3/VI-Patch",
     "description": "VI patches for PS5",
-    "stars": 1096,
+    "stars": 1152,
     "language": "C",
     "html_url": "https://github.com/ZiZc3/VI-Patch"
   },
@@ -103,16 +76,25 @@
     "name": "jaxe",
     "full_name": "eikkapine/jaxe",
     "description": "jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.",
-    "stars": 975,
+    "stars": 1101,
     "language": "Rust",
     "html_url": "https://github.com/eikkapine/jaxe"
+  },
+  {
+    "id": 1479234983,
+    "name": "uncensored-nsfw-ai-zh",
+    "full_name": "paipiange/uncensored-nsfw-ai-zh",
+    "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+    "stars": 1079,
+    "language": "HTML",
+    "html_url": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
   },
   {
     "id": 1477246405,
     "name": "kstuff-ng",
     "full_name": "EchoStretch/kstuff-ng",
     "description": null,
-    "stars": 959,
+    "stars": 1046,
     "language": "C",
     "html_url": "https://github.com/EchoStretch/kstuff-ng"
   },
@@ -121,62 +103,80 @@
     "name": "vilauncher",
     "full_name": "dazacode/vilauncher",
     "description": "VILauncher: install, update and play community game projects. You bring your own game build.",
-    "stars": 923,
+    "stars": 947,
     "language": "Rust",
     "html_url": "https://github.com/dazacode/vilauncher"
-  },
-  {
-    "id": 1479234983,
-    "name": "uncensored-nsfw-ai-zh",
-    "full_name": "paipiange/uncensored-nsfw-ai-zh",
-    "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-    "stars": 787,
-    "language": "HTML",
-    "html_url": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
-  },
-  {
-    "id": 1476982138,
-    "name": "openaeo",
-    "full_name": "wespreadjam/openaeo",
-    "description": null,
-    "stars": 757,
-    "language": "Python",
-    "html_url": "https://github.com/wespreadjam/openaeo"
   },
   {
     "id": 1477542128,
     "name": "img-auto-parallax",
     "full_name": "antfu/img-auto-parallax",
     "description": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
-    "stars": 740,
+    "stars": 834,
     "language": "TypeScript",
     "html_url": "https://github.com/antfu/img-auto-parallax"
   },
   {
-    "id": 1473781940,
-    "name": "clara",
-    "full_name": "sherwinvishesh/clara",
-    "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
-    "stars": 738,
-    "language": "TypeScript",
-    "html_url": "https://github.com/sherwinvishesh/clara"
-  },
-  {
-    "id": 1472887718,
-    "name": "ps5-fpsunlocker-gta6",
-    "full_name": "HSgod/ps5-fpsunlocker-gta6",
-    "description": "Unlock FPS, enable FrameGen and fix Weather on Vice City for jailbroken PS5, better than ever before [.elf]",
-    "stars": 690,
-    "language": "C",
-    "html_url": "https://github.com/HSgod/ps5-fpsunlocker-gta6"
-  },
-  {
-    "id": 1478410117,
-    "name": "nsp-box-emulator-x64",
-    "full_name": "stonemillkeystone33/nsp-box-emulator-x64",
-    "description": "NSP Box, NSP Box Download Free Windows x64, NSP Box Pro Portable Studio Setup, Nsp Box Emulator",
-    "stars": 653,
+    "id": 1476982138,
+    "name": "openaeo",
+    "full_name": "wespreadjam/openaeo",
+    "description": null,
+    "stars": 816,
     "language": "Python",
-    "html_url": "https://github.com/stonemillkeystone33/nsp-box-emulator-x64"
+    "html_url": "https://github.com/wespreadjam/openaeo"
+  },
+  {
+    "id": 1477787589,
+    "name": "fuck_baidunetdisk",
+    "full_name": "Futureppo/fuck_baidunetdisk",
+    "description": "去你妈的限速，百度网盘不限速下载！",
+    "stars": 781,
+    "language": "Go",
+    "html_url": "https://github.com/Futureppo/fuck_baidunetdisk"
+  },
+  {
+    "id": 1477388943,
+    "name": "truss",
+    "full_name": "finiteloop/truss",
+    "description": "Truss is a programming language designed for agent-written software",
+    "stars": 734,
+    "language": "Rust",
+    "html_url": "https://github.com/finiteloop/truss"
+  },
+  {
+    "id": 1474883363,
+    "name": "ReVIctory",
+    "full_name": "ReTerryDavis/ReVIctory",
+    "description": null,
+    "stars": 711,
+    "language": "Rust",
+    "html_url": "https://github.com/ReTerryDavis/ReVIctory"
+  },
+  {
+    "id": 1474678664,
+    "name": "gguf-radar",
+    "full_name": "Root0ne/gguf-radar",
+    "description": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
+    "stars": 649,
+    "language": "Python",
+    "html_url": "https://github.com/Root0ne/gguf-radar"
+  },
+  {
+    "id": 1476982305,
+    "name": "ui-catalogue",
+    "full_name": "Danil0v3s/ui-catalogue",
+    "description": null,
+    "stars": 594,
+    "language": "HTML",
+    "html_url": "https://github.com/Danil0v3s/ui-catalogue"
+  },
+  {
+    "id": 1476749632,
+    "name": "unprompted",
+    "full_name": "mocasus/unprompted",
+    "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
+    "stars": 594,
+    "language": "JavaScript",
+    "html_url": "https://github.com/mocasus/unprompted"
   }
 ]
