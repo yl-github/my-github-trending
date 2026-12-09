@@ -1,37 +1,19 @@
 [
   {
-    "id": 1481116531,
-    "name": "sculta",
-    "full_name": "wrong-nebula/sculta",
-    "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-    "stars": 13305,
-    "language": "Rust",
-    "html_url": "https://github.com/wrong-nebula/sculta"
-  },
-  {
     "id": 1484590534,
     "name": "larp",
     "full_name": "larpcity/larp",
     "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-    "stars": 10318,
+    "stars": 12963,
     "language": "HLSL",
     "html_url": "https://github.com/larpcity/larp"
-  },
-  {
-    "id": 1480450111,
-    "name": "WSM",
-    "full_name": "mxhm11cr/WSM",
-    "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-    "stars": 5385,
-    "language": "C++",
-    "html_url": "https://github.com/mxhm11cr/WSM"
   },
   {
     "id": 1485412935,
     "name": "Game-Anything",
     "full_name": "HKUDS/Game-Anything",
     "description": "Game-Anything: Play Games. Learn Anything",
-    "stars": 3086,
+    "stars": 3831,
     "language": "JavaScript",
     "html_url": "https://github.com/HKUDS/Game-Anything"
   },
@@ -40,143 +22,161 @@
     "name": "MFlashKV",
     "full_name": "MiniMax-AI/MFlashKV",
     "description": null,
-    "stars": 2065,
+    "stars": 2510,
     "language": "C++",
     "html_url": "https://github.com/MiniMax-AI/MFlashKV"
-  },
-  {
-    "id": 1481287807,
-    "name": "Lyra",
-    "full_name": "luka0x12/Lyra",
-    "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-    "stars": 1845,
-    "language": "Python",
-    "html_url": "https://github.com/luka0x12/Lyra"
   },
   {
     "id": 1482853152,
     "name": "pixelcore",
     "full_name": "xikhar/pixelcore",
     "description": "An Agent Skill for making pixel art games and animations",
-    "stars": 1689,
+    "stars": 2118,
     "language": "JavaScript",
     "html_url": "https://github.com/xikhar/pixelcore"
   },
   {
-    "id": 1483794163,
-    "name": "formal-papers",
-    "full_name": "google-deepmind/formal-papers",
-    "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
-    "stars": 1346,
-    "language": "Lean",
-    "html_url": "https://github.com/google-deepmind/formal-papers"
-  },
-  {
-    "id": 1481773725,
-    "name": "MiniMax-M4",
-    "full_name": "MiniMax-AI/MiniMax-M4",
-    "description": null,
-    "stars": 1211,
-    "language": null,
-    "html_url": "https://github.com/MiniMax-AI/MiniMax-M4"
-  },
-  {
-    "id": 1485318130,
-    "name": "vphone-windows",
-    "full_name": "atomsprout/vphone-windows",
-    "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
-    "stars": 1149,
-    "language": "PowerShell",
-    "html_url": "https://github.com/atomsprout/vphone-windows"
-  },
-  {
-    "id": 1482299968,
-    "name": "g1-multiline-research",
-    "full_name": "RX-003/g1-multiline-research",
-    "description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
-    "stars": 1143,
+    "id": 1488329923,
+    "name": "awesome-claude-trading",
+    "full_name": "RitOnchain/awesome-claude-trading",
+    "description": "Curated list of awesome Claude trading resources.",
+    "stars": 2098,
     "language": "Python",
-    "html_url": "https://github.com/RX-003/g1-multiline-research"
-  },
-  {
-    "id": 1483386487,
-    "name": "how-agentic",
-    "full_name": "datawhalechina/how-agentic",
-    "description": "📚 《从零开始设计智能体》",
-    "stars": 1073,
-    "language": "Python",
-    "html_url": "https://github.com/datawhalechina/how-agentic"
-  },
-  {
-    "id": 1483184272,
-    "name": "vibeOS",
-    "full_name": "DimitriFourny/vibeOS",
-    "description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
-    "stars": 882,
-    "language": "Rust",
-    "html_url": "https://github.com/DimitriFourny/vibeOS"
-  },
-  {
-    "id": 1482595583,
-    "name": "rust-blender-mcp",
-    "full_name": "EL4CTEO/rust-blender-mcp",
-    "description": "Blender MCP, in Rust. 20x faster tool calls.",
-    "stars": 865,
-    "language": "Rust",
-    "html_url": "https://github.com/EL4CTEO/rust-blender-mcp"
-  },
-  {
-    "id": 1482049523,
-    "name": "dictator-win",
-    "full_name": "sarvarbekabdupattoyev/dictator-win",
-    "description": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
-    "stars": 818,
-    "language": "Python",
-    "html_url": "https://github.com/sarvarbekabdupattoyev/dictator-win"
-  },
-  {
-    "id": 1481474922,
-    "name": "nvdriver-windows",
-    "full_name": "nvdriver/nvdriver-windows",
-    "description": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver",
-    "stars": 816,
-    "language": "Rust",
-    "html_url": "https://github.com/nvdriver/nvdriver-windows"
+    "html_url": "https://github.com/RitOnchain/awesome-claude-trading"
   },
   {
     "id": 1486665636,
     "name": "zword",
     "full_name": "sai2fast/zword",
     "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-    "stars": 721,
+    "stars": 1590,
     "language": "Rust",
     "html_url": "https://github.com/sai2fast/zword"
   },
   {
-    "id": 1481107156,
-    "name": "RustCord",
-    "full_name": "VRonGitHub/RustCord",
-    "description": "Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine.",
-    "stars": 708,
-    "language": "Rust",
-    "html_url": "https://github.com/VRonGitHub/RustCord"
+    "id": 1483794163,
+    "name": "formal-papers",
+    "full_name": "google-deepmind/formal-papers",
+    "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+    "stars": 1428,
+    "language": "Lean",
+    "html_url": "https://github.com/google-deepmind/formal-papers"
   },
   {
-    "id": 1480781204,
-    "name": "luci-theme-maofan",
-    "full_name": "huladabang/luci-theme-maofan",
-    "description": "MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘",
-    "stars": 701,
-    "language": "JavaScript",
-    "html_url": "https://github.com/huladabang/luci-theme-maofan"
+    "id": 1485318130,
+    "name": "vphone-windows",
+    "full_name": "atomsprout/vphone-windows",
+    "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+    "stars": 1414,
+    "language": "PowerShell",
+    "html_url": "https://github.com/atomsprout/vphone-windows"
+  },
+  {
+    "id": 1483386487,
+    "name": "how-agentic",
+    "full_name": "datawhalechina/how-agentic",
+    "description": "📚 《从零开始设计智能体》",
+    "stars": 1285,
+    "language": "Python",
+    "html_url": "https://github.com/datawhalechina/how-agentic"
+  },
+  {
+    "id": 1484743156,
+    "name": "covex-neuron",
+    "full_name": "Covex-Code/covex-neuron",
+    "description": null,
+    "stars": 1260,
+    "language": "Python",
+    "html_url": "https://github.com/Covex-Code/covex-neuron"
+  },
+  {
+    "id": 1481773725,
+    "name": "MiniMax-M4",
+    "full_name": "MiniMax-AI/MiniMax-M4",
+    "description": null,
+    "stars": 1250,
+    "language": null,
+    "html_url": "https://github.com/MiniMax-AI/MiniMax-M4"
+  },
+  {
+    "id": 1482299968,
+    "name": "g1-multiline-research",
+    "full_name": "RX-003/g1-multiline-research",
+    "description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+    "stars": 1219,
+    "language": "Python",
+    "html_url": "https://github.com/RX-003/g1-multiline-research"
+  },
+  {
+    "id": 1485631459,
+    "name": "fastsh",
+    "full_name": "QwinkleTee/fastsh",
+    "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+    "stars": 1071,
+    "language": "Rust",
+    "html_url": "https://github.com/QwinkleTee/fastsh"
+  },
+  {
+    "id": 1482595583,
+    "name": "rust-blender-mcp",
+    "full_name": "EL4CTEO/rust-blender-mcp",
+    "description": "Blender MCP, in Rust. 20x faster tool calls.",
+    "stars": 1070,
+    "language": "Rust",
+    "html_url": "https://github.com/EL4CTEO/rust-blender-mcp"
+  },
+  {
+    "id": 1487029964,
+    "name": "Vidu-S3",
+    "full_name": "shengshu-ai/Vidu-S3",
+    "description": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
+    "stars": 1022,
+    "language": "Python",
+    "html_url": "https://github.com/shengshu-ai/Vidu-S3"
+  },
+  {
+    "id": 1481474922,
+    "name": "nvdriver-windows",
+    "full_name": "nvdriver/nvdriver-windows",
+    "description": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver",
+    "stars": 993,
+    "language": "Rust",
+    "html_url": "https://github.com/nvdriver/nvdriver-windows"
+  },
+  {
+    "id": 1483184272,
+    "name": "vibeOS",
+    "full_name": "DimitriFourny/vibeOS",
+    "description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+    "stars": 926,
+    "language": "Rust",
+    "html_url": "https://github.com/DimitriFourny/vibeOS"
+  },
+  {
+    "id": 1486392858,
+    "name": "meshmuse",
+    "full_name": "liebridunin1973/meshmuse",
+    "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+    "stars": 836,
+    "language": null,
+    "html_url": "https://github.com/liebridunin1973/meshmuse"
   },
   {
     "id": 1484458695,
     "name": "plugin",
     "full_name": "BilibiliSponsorBlock/plugin",
     "description": "小电视空降助手（Re 复活版？）",
-    "stars": 698,
+    "stars": 833,
     "language": "TypeScript",
     "html_url": "https://github.com/BilibiliSponsorBlock/plugin"
+  },
+  {
+    "id": 1482049523,
+    "name": "dictator-win",
+    "full_name": "sarvarbekabdupattoyev/dictator-win",
+    "description": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
+    "stars": 820,
+    "language": "Python",
+    "html_url": "https://github.com/sarvarbekabdupattoyev/dictator-win"
   }
 ]
