@@ -4,43 +4,25 @@
     "name": "iDroid",
     "full_name": "tiann/iDroid",
     "description": "Open an app. You're in iOS.",
-    "stars": 9365,
+    "stars": 10873,
     "language": "C++",
     "html_url": "https://github.com/tiann/iDroid"
-  },
-  {
-    "id": 1485412935,
-    "name": "Game-Anything",
-    "full_name": "HKUDS/Game-Anything",
-    "description": "Game-Anything: Play Games. Learn Anything",
-    "stars": 6392,
-    "language": "JavaScript",
-    "html_url": "https://github.com/HKUDS/Game-Anything"
   },
   {
     "id": 1491559010,
     "name": "all-uncensored-ai",
     "full_name": "51bodila/all-uncensored-ai",
     "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-    "stars": 5495,
+    "stars": 6039,
     "language": "Python",
     "html_url": "https://github.com/51bodila/all-uncensored-ai"
-  },
-  {
-    "id": 1486230957,
-    "name": "vodka",
-    "full_name": "skuza-oss/vodka",
-    "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-    "stars": 4651,
-    "language": "HLSL",
-    "html_url": "https://github.com/skuza-oss/vodka"
   },
   {
     "id": 1488329923,
     "name": "awesome-claude-trading",
     "full_name": "RitOnchain/awesome-claude-trading",
     "description": "Curated list of awesome Claude trading resources.",
-    "stars": 4398,
+    "stars": 4490,
     "language": "Python",
     "html_url": "https://github.com/RitOnchain/awesome-claude-trading"
   },
@@ -49,124 +31,124 @@
     "name": "quant-trading-math",
     "full_name": "51bodila/quant-trading-math",
     "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-    "stars": 3601,
+    "stars": 3701,
     "language": "Python",
     "html_url": "https://github.com/51bodila/quant-trading-math"
-  },
-  {
-    "id": 1489850156,
-    "name": "langcore-live2d-studio",
-    "full_name": "Misakago/langcore-live2d-studio",
-    "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
-    "stars": 2818,
-    "language": "TypeScript",
-    "html_url": "https://github.com/Misakago/langcore-live2d-studio"
   },
   {
     "id": 1488556006,
     "name": "Qwen-SVG",
     "full_name": "QwenLM/Qwen-SVG",
     "description": null,
-    "stars": 2809,
+    "stars": 3022,
     "language": null,
     "html_url": "https://github.com/QwenLM/Qwen-SVG"
   },
   {
-    "id": 1486665636,
-    "name": "zword",
-    "full_name": "sai2fast/zword",
-    "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-    "stars": 2612,
-    "language": "Rust",
-    "html_url": "https://github.com/sai2fast/zword"
+    "id": 1489850156,
+    "name": "langcore-live2d-studio",
+    "full_name": "Misakago/langcore-live2d-studio",
+    "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+    "stars": 3016,
+    "language": "TypeScript",
+    "html_url": "https://github.com/Misakago/langcore-live2d-studio"
   },
   {
     "id": 1488390077,
     "name": "simbox",
     "full_name": "anshpay/simbox",
     "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
-    "stars": 2589,
+    "stars": 3013,
     "language": "Python",
     "html_url": "https://github.com/anshpay/simbox"
+  },
+  {
+    "id": 1486665636,
+    "name": "zword",
+    "full_name": "sai2fast/zword",
+    "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+    "stars": 2727,
+    "language": "Rust",
+    "html_url": "https://github.com/sai2fast/zword"
   },
   {
     "id": 1491482026,
     "name": "awesome-free-ai-apis",
     "full_name": "RitOnchain/awesome-free-ai-apis",
     "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-    "stars": 2380,
+    "stars": 2646,
     "language": "Python",
     "html_url": "https://github.com/RitOnchain/awesome-free-ai-apis"
-  },
-  {
-    "id": 1485318130,
-    "name": "vphone-windows",
-    "full_name": "atomsprout/vphone-windows",
-    "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
-    "stars": 2035,
-    "language": "Swift",
-    "html_url": "https://github.com/atomsprout/vphone-windows"
-  },
-  {
-    "id": 1485631459,
-    "name": "fastsh",
-    "full_name": "QwinkleTee/fastsh",
-    "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
-    "stars": 2025,
-    "language": "Rust",
-    "html_url": "https://github.com/QwinkleTee/fastsh"
   },
   {
     "id": 1491626650,
     "name": "tear",
     "full_name": "anomalyco/tear",
     "description": "Deterministic simulation and model-based testing. Verify your code.",
-    "stars": 1596,
+    "stars": 1700,
     "language": "TypeScript",
     "html_url": "https://github.com/anomalyco/tear"
+  },
+  {
+    "id": 1492178819,
+    "name": "ACE-Music-V1-Flash",
+    "full_name": "ACE-Music/ACE-Music-V1-Flash",
+    "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+    "stars": 1635,
+    "language": "Python",
+    "html_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
   },
   {
     "id": 1487029964,
     "name": "Vidu-S3",
     "full_name": "shengshu-ai/Vidu-S3",
     "description": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
-    "stars": 1487,
+    "stars": 1552,
     "language": "Python",
     "html_url": "https://github.com/shengshu-ai/Vidu-S3"
-  },
-  {
-    "id": 1486392858,
-    "name": "meshmuse",
-    "full_name": "liebridunin1973/meshmuse",
-    "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
-    "stars": 1435,
-    "language": null,
-    "html_url": "https://github.com/liebridunin1973/meshmuse"
   },
   {
     "id": 1489654190,
     "name": "universal-brain",
     "full_name": "facebookresearch/universal-brain",
     "description": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
-    "stars": 1432,
+    "stars": 1510,
     "language": "Jupyter Notebook",
     "html_url": "https://github.com/facebookresearch/universal-brain"
   },
   {
-    "id": 1485453993,
-    "name": "wasmdroid",
-    "full_name": "Aditya1404Sal/wasmdroid",
-    "description": "📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.",
-    "stars": 1416,
-    "language": "JavaScript",
-    "html_url": "https://github.com/Aditya1404Sal/wasmdroid"
+    "id": 1486392858,
+    "name": "meshmuse",
+    "full_name": "liebridunin1973/meshmuse",
+    "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+    "stars": 1438,
+    "language": null,
+    "html_url": "https://github.com/liebridunin1973/meshmuse"
+  },
+  {
+    "id": 1493371032,
+    "name": "blood",
+    "full_name": "anomalyco/blood",
+    "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+    "stars": 1312,
+    "language": null,
+    "html_url": "https://github.com/anomalyco/blood"
+  },
+  {
+    "id": 1490508481,
+    "name": "open-factory-spec",
+    "full_name": "warpdotdev/open-factory-spec",
+    "description": "Open Factory Spec is an open, declarative specification for building software factories.",
+    "stars": 1154,
+    "language": null,
+    "html_url": "https://github.com/warpdotdev/open-factory-spec"
   },
   {
     "id": 1488346047,
     "name": "sleepytoken",
     "full_name": "erkamyaman/sleepytoken",
     "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-    "stars": 1015,
+    "stars": 1129,
     "language": "Rust",
     "html_url": "https://github.com/erkamyaman/sleepytoken"
   },
@@ -175,8 +157,26 @@
     "name": "banana3-25d-parallax",
     "full_name": "maobao-ai/banana3-25d-parallax",
     "description": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
-    "stars": 981,
+    "stars": 1048,
     "language": "Python",
     "html_url": "https://github.com/maobao-ai/banana3-25d-parallax"
+  },
+  {
+    "id": 1493205784,
+    "name": "awesome-chatgpt-trading",
+    "full_name": "51bodila/awesome-chatgpt-trading",
+    "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+    "stars": 945,
+    "language": "Python",
+    "html_url": "https://github.com/51bodila/awesome-chatgpt-trading"
+  },
+  {
+    "id": 1492916537,
+    "name": "cpp-3d-styles",
+    "full_name": "petergpt/cpp-3d-styles",
+    "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+    "stars": 852,
+    "language": "C++",
+    "html_url": "https://github.com/petergpt/cpp-3d-styles"
   }
 ]
