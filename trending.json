@@ -4,7 +4,7 @@
     "name": "iDroid",
     "full_name": "tiann/iDroid",
     "description": "Open an app. You're in iOS.",
-    "stars": 10873,
+    "stars": 12428,
     "language": "C++",
     "html_url": "https://github.com/tiann/iDroid"
   },
@@ -13,7 +13,7 @@
     "name": "all-uncensored-ai",
     "full_name": "51bodila/all-uncensored-ai",
     "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-    "stars": 6039,
+    "stars": 6516,
     "language": "Python",
     "html_url": "https://github.com/51bodila/all-uncensored-ai"
   },
@@ -22,7 +22,7 @@
     "name": "awesome-claude-trading",
     "full_name": "RitOnchain/awesome-claude-trading",
     "description": "Curated list of awesome Claude trading resources.",
-    "stars": 4490,
+    "stars": 4548,
     "language": "Python",
     "html_url": "https://github.com/RitOnchain/awesome-claude-trading"
   },
@@ -31,133 +31,115 @@
     "name": "quant-trading-math",
     "full_name": "51bodila/quant-trading-math",
     "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-    "stars": 3701,
+    "stars": 3858,
     "language": "Python",
     "html_url": "https://github.com/51bodila/quant-trading-math"
-  },
-  {
-    "id": 1488556006,
-    "name": "Qwen-SVG",
-    "full_name": "QwenLM/Qwen-SVG",
-    "description": null,
-    "stars": 3022,
-    "language": null,
-    "html_url": "https://github.com/QwenLM/Qwen-SVG"
-  },
-  {
-    "id": 1489850156,
-    "name": "langcore-live2d-studio",
-    "full_name": "Misakago/langcore-live2d-studio",
-    "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
-    "stars": 3016,
-    "language": "TypeScript",
-    "html_url": "https://github.com/Misakago/langcore-live2d-studio"
   },
   {
     "id": 1488390077,
     "name": "simbox",
     "full_name": "anshpay/simbox",
     "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
-    "stars": 3013,
+    "stars": 3269,
     "language": "Python",
     "html_url": "https://github.com/anshpay/simbox"
   },
   {
-    "id": 1486665636,
-    "name": "zword",
-    "full_name": "sai2fast/zword",
-    "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-    "stars": 2727,
-    "language": "Rust",
-    "html_url": "https://github.com/sai2fast/zword"
+    "id": 1489850156,
+    "name": "langcore-live2d-studio",
+    "full_name": "Misakago/langcore-live2d-studio",
+    "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+    "stars": 3200,
+    "language": "TypeScript",
+    "html_url": "https://github.com/Misakago/langcore-live2d-studio"
+  },
+  {
+    "id": 1488556006,
+    "name": "Qwen-SVG",
+    "full_name": "QwenLM/Qwen-SVG",
+    "description": null,
+    "stars": 3189,
+    "language": null,
+    "html_url": "https://github.com/QwenLM/Qwen-SVG"
   },
   {
     "id": 1491482026,
     "name": "awesome-free-ai-apis",
     "full_name": "RitOnchain/awesome-free-ai-apis",
     "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-    "stars": 2646,
+    "stars": 2797,
     "language": "Python",
     "html_url": "https://github.com/RitOnchain/awesome-free-ai-apis"
-  },
-  {
-    "id": 1491626650,
-    "name": "tear",
-    "full_name": "anomalyco/tear",
-    "description": "Deterministic simulation and model-based testing. Verify your code.",
-    "stars": 1700,
-    "language": "TypeScript",
-    "html_url": "https://github.com/anomalyco/tear"
   },
   {
     "id": 1492178819,
     "name": "ACE-Music-V1-Flash",
     "full_name": "ACE-Music/ACE-Music-V1-Flash",
     "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-    "stars": 1635,
+    "stars": 2243,
     "language": "Python",
     "html_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
   },
   {
-    "id": 1487029964,
-    "name": "Vidu-S3",
-    "full_name": "shengshu-ai/Vidu-S3",
-    "description": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
-    "stars": 1552,
-    "language": "Python",
-    "html_url": "https://github.com/shengshu-ai/Vidu-S3"
-  },
-  {
-    "id": 1489654190,
-    "name": "universal-brain",
-    "full_name": "facebookresearch/universal-brain",
-    "description": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
-    "stars": 1510,
-    "language": "Jupyter Notebook",
-    "html_url": "https://github.com/facebookresearch/universal-brain"
-  },
-  {
-    "id": 1486392858,
-    "name": "meshmuse",
-    "full_name": "liebridunin1973/meshmuse",
-    "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
-    "stars": 1438,
-    "language": null,
-    "html_url": "https://github.com/liebridunin1973/meshmuse"
+    "id": 1491626650,
+    "name": "tear",
+    "full_name": "anomalyco/tear",
+    "description": "Deterministic simulation and model-based testing. Verify your code.",
+    "stars": 1766,
+    "language": "TypeScript",
+    "html_url": "https://github.com/anomalyco/tear"
   },
   {
     "id": 1493371032,
     "name": "blood",
     "full_name": "anomalyco/blood",
     "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
-    "stars": 1312,
+    "stars": 1711,
     "language": null,
     "html_url": "https://github.com/anomalyco/blood"
   },
   {
-    "id": 1490508481,
-    "name": "open-factory-spec",
-    "full_name": "warpdotdev/open-factory-spec",
-    "description": "Open Factory Spec is an open, declarative specification for building software factories.",
-    "stars": 1154,
-    "language": null,
-    "html_url": "https://github.com/warpdotdev/open-factory-spec"
+    "id": 1489654190,
+    "name": "universal-brain",
+    "full_name": "facebookresearch/universal-brain",
+    "description": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+    "stars": 1586,
+    "language": "Jupyter Notebook",
+    "html_url": "https://github.com/facebookresearch/universal-brain"
+  },
+  {
+    "id": 1492916537,
+    "name": "cpp-3d-styles",
+    "full_name": "petergpt/cpp-3d-styles",
+    "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+    "stars": 1495,
+    "language": "C++",
+    "html_url": "https://github.com/petergpt/cpp-3d-styles"
   },
   {
     "id": 1488346047,
     "name": "sleepytoken",
     "full_name": "erkamyaman/sleepytoken",
     "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-    "stars": 1129,
+    "stars": 1382,
     "language": "Rust",
     "html_url": "https://github.com/erkamyaman/sleepytoken"
+  },
+  {
+    "id": 1490508481,
+    "name": "open-factory-spec",
+    "full_name": "warpdotdev/open-factory-spec",
+    "description": "Open Factory Spec is an open, declarative specification for building software factories.",
+    "stars": 1283,
+    "language": null,
+    "html_url": "https://github.com/warpdotdev/open-factory-spec"
   },
   {
     "id": 1490162767,
     "name": "banana3-25d-parallax",
     "full_name": "maobao-ai/banana3-25d-parallax",
     "description": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
-    "stars": 1048,
+    "stars": 1129,
     "language": "Python",
     "html_url": "https://github.com/maobao-ai/banana3-25d-parallax"
   },
@@ -166,17 +148,35 @@
     "name": "awesome-chatgpt-trading",
     "full_name": "51bodila/awesome-chatgpt-trading",
     "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
-    "stars": 945,
+    "stars": 1025,
     "language": "Python",
     "html_url": "https://github.com/51bodila/awesome-chatgpt-trading"
   },
   {
-    "id": 1492916537,
-    "name": "cpp-3d-styles",
-    "full_name": "petergpt/cpp-3d-styles",
-    "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
-    "stars": 852,
-    "language": "C++",
-    "html_url": "https://github.com/petergpt/cpp-3d-styles"
+    "id": 1488161652,
+    "name": "P-Accept",
+    "full_name": "mikutyan4/P-Accept",
+    "description": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
+    "stars": 1008,
+    "language": "Python",
+    "html_url": "https://github.com/mikutyan4/P-Accept"
+  },
+  {
+    "id": 1493270971,
+    "name": "Opusetta",
+    "full_name": "ShintoKosei/Opusetta",
+    "description": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
+    "stars": 868,
+    "language": "Kotlin",
+    "html_url": "https://github.com/ShintoKosei/Opusetta"
+  },
+  {
+    "id": 1490085785,
+    "name": "vpngate-auto-sub",
+    "full_name": "erick-hj010/vpngate-auto-sub",
+    "description": "把 VPN Gate 节点自动变成不断线的 Mihomo 订阅：定时刷新＋IP 排位＋自动换班",
+    "stars": 848,
+    "language": "Python",
+    "html_url": "https://github.com/erick-hj010/vpngate-auto-sub"
   }
 ]
