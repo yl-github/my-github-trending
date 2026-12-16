@@ -1,55 +1,28 @@
 [
   {
-    "id": 1489890511,
-    "name": "iDroid",
-    "full_name": "tiann/iDroid",
-    "description": "Open an app. You're in iOS.",
-    "stars": 13831,
-    "language": "C++",
-    "html_url": "https://github.com/tiann/iDroid"
+    "id": 1497050842,
+    "name": "freefall",
+    "full_name": "walidboulanouar/freefall",
+    "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+    "stars": 12654,
+    "language": "Python",
+    "html_url": "https://github.com/walidboulanouar/freefall"
   },
   {
     "id": 1491559010,
     "name": "all-uncensored-ai",
     "full_name": "51bodila/all-uncensored-ai",
     "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-    "stars": 6954,
+    "stars": 7072,
     "language": "Python",
     "html_url": "https://github.com/51bodila/all-uncensored-ai"
-  },
-  {
-    "id": 1497050842,
-    "name": "freefall",
-    "full_name": "walidboulanouar/freefall",
-    "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-    "stars": 4688,
-    "language": "Python",
-    "html_url": "https://github.com/walidboulanouar/freefall"
-  },
-  {
-    "id": 1490501084,
-    "name": "quant-trading-math",
-    "full_name": "51bodila/quant-trading-math",
-    "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-    "stars": 3972,
-    "language": "Python",
-    "html_url": "https://github.com/51bodila/quant-trading-math"
-  },
-  {
-    "id": 1489850156,
-    "name": "langcore-live2d-studio",
-    "full_name": "Misakago/langcore-live2d-studio",
-    "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
-    "stars": 3424,
-    "language": "TypeScript",
-    "html_url": "https://github.com/Misakago/langcore-live2d-studio"
   },
   {
     "id": 1491482026,
     "name": "awesome-free-ai-apis",
     "full_name": "RitOnchain/awesome-free-ai-apis",
     "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-    "stars": 2931,
+    "stars": 3018,
     "language": "Python",
     "html_url": "https://github.com/RitOnchain/awesome-free-ai-apis"
   },
@@ -58,7 +31,7 @@
     "name": "ACE-Music-V1-Flash",
     "full_name": "ACE-Music/ACE-Music-V1-Flash",
     "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-    "stars": 2642,
+    "stars": 2830,
     "language": "Python",
     "html_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
   },
@@ -67,7 +40,7 @@
     "name": "blood",
     "full_name": "anomalyco/blood",
     "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
-    "stars": 2019,
+    "stars": 2160,
     "language": null,
     "html_url": "https://github.com/anomalyco/blood"
   },
@@ -76,7 +49,7 @@
     "name": "cpp-3d-styles",
     "full_name": "petergpt/cpp-3d-styles",
     "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
-    "stars": 1926,
+    "stars": 2039,
     "language": "C++",
     "html_url": "https://github.com/petergpt/cpp-3d-styles"
   },
@@ -85,52 +58,52 @@
     "name": "tear",
     "full_name": "anomalyco/tear",
     "description": "Deterministic simulation and model-based testing. Verify your code.",
-    "stars": 1883,
+    "stars": 1926,
     "language": "TypeScript",
     "html_url": "https://github.com/anomalyco/tear"
   },
   {
-    "id": 1489654190,
-    "name": "universal-brain",
-    "full_name": "facebookresearch/universal-brain",
-    "description": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
-    "stars": 1666,
-    "language": "Jupyter Notebook",
-    "html_url": "https://github.com/facebookresearch/universal-brain"
+    "id": 1496974666,
+    "name": "opensky",
+    "full_name": "saadkamal/opensky",
+    "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+    "stars": 1557,
+    "language": "JavaScript",
+    "html_url": "https://github.com/saadkamal/opensky"
   },
   {
-    "id": 1490508481,
-    "name": "open-factory-spec",
-    "full_name": "warpdotdev/open-factory-spec",
-    "description": "Open Factory Spec is an open, declarative specification for building software factories.",
-    "stars": 1390,
-    "language": null,
-    "html_url": "https://github.com/warpdotdev/open-factory-spec"
-  },
-  {
-    "id": 1490162767,
-    "name": "banana3-25d-parallax",
-    "full_name": "maobao-ai/banana3-25d-parallax",
-    "description": "Turn ONE flat image into a 60fps 2.5D parallax reel with Nano Banana 3 native RGBA layers, Original Pixel Grafting (SSIM-verified), 6.3x multiprocess renderer & 5 camera presets.",
-    "stars": 1278,
-    "language": "Python",
-    "html_url": "https://github.com/maobao-ai/banana3-25d-parallax"
+    "id": 1493178280,
+    "name": "hotd0g",
+    "full_name": "lostfnm/hotd0g",
+    "description": null,
+    "stars": 1526,
+    "language": "Objective-C",
+    "html_url": "https://github.com/lostfnm/hotd0g"
   },
   {
     "id": 1493205784,
     "name": "awesome-chatgpt-trading",
     "full_name": "51bodila/awesome-chatgpt-trading",
     "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
-    "stars": 1109,
+    "stars": 1140,
     "language": "Python",
     "html_url": "https://github.com/51bodila/awesome-chatgpt-trading"
+  },
+  {
+    "id": 1490952445,
+    "name": "omega",
+    "full_name": "future-agi/omega",
+    "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+    "stars": 1075,
+    "language": "TypeScript",
+    "html_url": "https://github.com/future-agi/omega"
   },
   {
     "id": 1493835409,
     "name": "Facet",
     "full_name": "huami1314/Facet",
     "description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
-    "stars": 982,
+    "stars": 1045,
     "language": "Swift",
     "html_url": "https://github.com/huami1314/Facet"
   },
@@ -139,7 +112,7 @@
     "name": "Opusetta",
     "full_name": "ShintoKosei/Opusetta",
     "description": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
-    "stars": 980,
+    "stars": 1010,
     "language": "Kotlin",
     "html_url": "https://github.com/ShintoKosei/Opusetta"
   },
@@ -148,35 +121,62 @@
     "name": "GPT-code-video-skills",
     "full_name": "zhenbai123/GPT-code-video-skills",
     "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
-    "stars": 916,
+    "stars": 986,
     "language": "Python",
     "html_url": "https://github.com/zhenbai123/GPT-code-video-skills"
   },
   {
-    "id": 1493178280,
-    "name": "hotd0g",
-    "full_name": "lostfnm/hotd0g",
+    "id": 1494579297,
+    "name": "nb3-pixel-character-craft",
+    "full_name": "cayden970207/nb3-pixel-character-craft",
+    "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+    "stars": 879,
+    "language": "Python",
+    "html_url": "https://github.com/cayden970207/nb3-pixel-character-craft"
+  },
+  {
+    "id": 1491065997,
+    "name": "Polaris",
+    "full_name": "seek0999v2/Polaris",
+    "description": "Free Fortnite companion app for Windows: today's item shop, a map of every chest and NPC, sprites, Infinite odds and patch changes read from the game files. No sign-in needed.",
+    "stars": 853,
+    "language": "JavaScript",
+    "html_url": "https://github.com/seek0999v2/Polaris"
+  },
+  {
+    "id": 1493468849,
+    "name": "geminidock",
+    "full_name": "hejingzhouai/geminidock",
+    "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+    "stars": 819,
+    "language": "Python",
+    "html_url": "https://github.com/hejingzhouai/geminidock"
+  },
+  {
+    "id": 1491887366,
+    "name": "prompt-and-agent-engineering",
+    "full_name": "O2eg/prompt-and-agent-engineering",
+    "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+    "stars": 812,
+    "language": "Python",
+    "html_url": "https://github.com/O2eg/prompt-and-agent-engineering"
+  },
+  {
+    "id": 1493158862,
+    "name": "ProcThreeTree",
+    "full_name": "SamG-Coder/ProcThreeTree",
     "description": null,
-    "stars": 912,
-    "language": "Objective-C",
-    "html_url": "https://github.com/lostfnm/hotd0g"
+    "stars": 795,
+    "language": "JavaScript",
+    "html_url": "https://github.com/SamG-Coder/ProcThreeTree"
   },
   {
-    "id": 1490085785,
-    "name": "vpngate-auto-sub",
-    "full_name": "erick-hj010/vpngate-auto-sub",
-    "description": "把 VPN Gate 节点自动变成不断线的 Mihomo 订阅：定时刷新＋IP 排位＋自动换班",
-    "stars": 905,
+    "id": 1493860624,
+    "name": "Plumb",
+    "full_name": "Exploit-Garbage/Plumb",
+    "description": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
+    "stars": 738,
     "language": "Python",
-    "html_url": "https://github.com/erick-hj010/vpngate-auto-sub"
-  },
-  {
-    "id": 1490551785,
-    "name": "icon-design",
-    "full_name": "Jaksenc/icon-design",
-    "description": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
-    "stars": 869,
-    "language": "Python",
-    "html_url": "https://github.com/Jaksenc/icon-design"
+    "html_url": "https://github.com/Exploit-Garbage/Plumb"
   }
 ]
