@@ -4,34 +4,25 @@
     "name": "freefall",
     "full_name": "walidboulanouar/freefall",
     "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-    "stars": 12654,
+    "stars": 20089,
     "language": "Python",
     "html_url": "https://github.com/walidboulanouar/freefall"
   },
   {
-    "id": 1491559010,
-    "name": "all-uncensored-ai",
-    "full_name": "51bodila/all-uncensored-ai",
-    "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-    "stars": 7072,
-    "language": "Python",
-    "html_url": "https://github.com/51bodila/all-uncensored-ai"
-  },
-  {
-    "id": 1491482026,
-    "name": "awesome-free-ai-apis",
-    "full_name": "RitOnchain/awesome-free-ai-apis",
-    "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-    "stars": 3018,
-    "language": "Python",
-    "html_url": "https://github.com/RitOnchain/awesome-free-ai-apis"
+    "id": 1496974666,
+    "name": "opensky",
+    "full_name": "saadkamal/opensky",
+    "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+    "stars": 3343,
+    "language": "JavaScript",
+    "html_url": "https://github.com/saadkamal/opensky"
   },
   {
     "id": 1492178819,
     "name": "ACE-Music-V1-Flash",
     "full_name": "ACE-Music/ACE-Music-V1-Flash",
     "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-    "stars": 2830,
+    "stars": 3278,
     "language": "Python",
     "html_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
   },
@@ -40,7 +31,7 @@
     "name": "blood",
     "full_name": "anomalyco/blood",
     "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
-    "stars": 2160,
+    "stars": 2280,
     "language": null,
     "html_url": "https://github.com/anomalyco/blood"
   },
@@ -49,70 +40,52 @@
     "name": "cpp-3d-styles",
     "full_name": "petergpt/cpp-3d-styles",
     "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
-    "stars": 2039,
+    "stars": 2126,
     "language": "C++",
     "html_url": "https://github.com/petergpt/cpp-3d-styles"
-  },
-  {
-    "id": 1491626650,
-    "name": "tear",
-    "full_name": "anomalyco/tear",
-    "description": "Deterministic simulation and model-based testing. Verify your code.",
-    "stars": 1926,
-    "language": "TypeScript",
-    "html_url": "https://github.com/anomalyco/tear"
-  },
-  {
-    "id": 1496974666,
-    "name": "opensky",
-    "full_name": "saadkamal/opensky",
-    "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-    "stars": 1557,
-    "language": "JavaScript",
-    "html_url": "https://github.com/saadkamal/opensky"
   },
   {
     "id": 1493178280,
     "name": "hotd0g",
     "full_name": "lostfnm/hotd0g",
     "description": null,
-    "stars": 1526,
+    "stars": 2102,
     "language": "Objective-C",
     "html_url": "https://github.com/lostfnm/hotd0g"
   },
   {
-    "id": 1493205784,
-    "name": "awesome-chatgpt-trading",
-    "full_name": "51bodila/awesome-chatgpt-trading",
-    "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
-    "stars": 1140,
-    "language": "Python",
-    "html_url": "https://github.com/51bodila/awesome-chatgpt-trading"
-  },
-  {
-    "id": 1490952445,
-    "name": "omega",
-    "full_name": "future-agi/omega",
-    "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-    "stars": 1075,
-    "language": "TypeScript",
-    "html_url": "https://github.com/future-agi/omega"
+    "id": 1497571407,
+    "name": "DeskDive",
+    "full_name": "lymvista/DeskDive",
+    "description": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+    "stars": 1362,
+    "language": "Rust",
+    "html_url": "https://github.com/lymvista/DeskDive"
   },
   {
     "id": 1493835409,
     "name": "Facet",
     "full_name": "huami1314/Facet",
     "description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
-    "stars": 1045,
+    "stars": 1179,
     "language": "Swift",
     "html_url": "https://github.com/huami1314/Facet"
+  },
+  {
+    "id": 1493205784,
+    "name": "awesome-chatgpt-trading",
+    "full_name": "51bodila/awesome-chatgpt-trading",
+    "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+    "stars": 1154,
+    "language": "Python",
+    "html_url": "https://github.com/51bodila/awesome-chatgpt-trading"
   },
   {
     "id": 1493270971,
     "name": "Opusetta",
     "full_name": "ShintoKosei/Opusetta",
     "description": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
-    "stars": 1010,
+    "stars": 1036,
     "language": "Kotlin",
     "html_url": "https://github.com/ShintoKosei/Opusetta"
   },
@@ -121,7 +94,7 @@
     "name": "GPT-code-video-skills",
     "full_name": "zhenbai123/GPT-code-video-skills",
     "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
-    "stars": 986,
+    "stars": 1028,
     "language": "Python",
     "html_url": "https://github.com/zhenbai123/GPT-code-video-skills"
   },
@@ -130,53 +103,80 @@
     "name": "nb3-pixel-character-craft",
     "full_name": "cayden970207/nb3-pixel-character-craft",
     "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
-    "stars": 879,
+    "stars": 967,
     "language": "Python",
     "html_url": "https://github.com/cayden970207/nb3-pixel-character-craft"
   },
   {
-    "id": 1491065997,
-    "name": "Polaris",
-    "full_name": "seek0999v2/Polaris",
-    "description": "Free Fortnite companion app for Windows: today's item shop, a map of every chest and NPC, sprites, Infinite odds and patch changes read from the game files. No sign-in needed.",
-    "stars": 853,
+    "id": 1498030094,
+    "name": "humanoit",
+    "full_name": "azakhary/humanoit",
+    "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+    "stars": 859,
     "language": "JavaScript",
-    "html_url": "https://github.com/seek0999v2/Polaris"
+    "html_url": "https://github.com/azakhary/humanoit"
   },
   {
     "id": 1493468849,
     "name": "geminidock",
     "full_name": "hejingzhouai/geminidock",
     "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
-    "stars": 819,
+    "stars": 854,
     "language": "Python",
     "html_url": "https://github.com/hejingzhouai/geminidock"
-  },
-  {
-    "id": 1491887366,
-    "name": "prompt-and-agent-engineering",
-    "full_name": "O2eg/prompt-and-agent-engineering",
-    "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
-    "stars": 812,
-    "language": "Python",
-    "html_url": "https://github.com/O2eg/prompt-and-agent-engineering"
   },
   {
     "id": 1493158862,
     "name": "ProcThreeTree",
     "full_name": "SamG-Coder/ProcThreeTree",
     "description": null,
-    "stars": 795,
+    "stars": 846,
     "language": "JavaScript",
     "html_url": "https://github.com/SamG-Coder/ProcThreeTree"
+  },
+  {
+    "id": 1494194672,
+    "name": "cloud-lab",
+    "full_name": "lovisdotio/cloud-lab",
+    "description": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
+    "stars": 837,
+    "language": "JavaScript",
+    "html_url": "https://github.com/lovisdotio/cloud-lab"
+  },
+  {
+    "id": 1494133523,
+    "name": "11charts-app",
+    "full_name": "11charts/11charts-app",
+    "description": "Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS.",
+    "stars": 834,
+    "language": null,
+    "html_url": "https://github.com/11charts/11charts-app"
   },
   {
     "id": 1493860624,
     "name": "Plumb",
     "full_name": "Exploit-Garbage/Plumb",
     "description": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
-    "stars": 738,
+    "stars": 776,
     "language": "Python",
     "html_url": "https://github.com/Exploit-Garbage/Plumb"
+  },
+  {
+    "id": 1492318696,
+    "name": "AI-API-Gateway-Rankings",
+    "full_name": "lmdk321321/AI-API-Gateway-Rankings",
+    "description": "AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT API gateway worldwide · Codex API gateway · Claude Code API relay · AI API gateway comparison · best AI API gateways · AI API provider rankings · third-party AI API providers · LLM API provider comparison ",
+    "stars": 738,
+    "language": "HTML",
+    "html_url": "https://github.com/lmdk321321/AI-API-Gateway-Rankings"
+  },
+  {
+    "id": 1493713699,
+    "name": "agx",
+    "full_name": "xsser/agx",
+    "description": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
+    "stars": 706,
+    "language": "Python",
+    "html_url": "https://github.com/xsser/agx"
   }
 ]
