@@ -4,7 +4,7 @@
     "name": "freefall",
     "full_name": "walidboulanouar/freefall",
     "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-    "stars": 20089,
+    "stars": 26684,
     "language": "Python",
     "html_url": "https://github.com/walidboulanouar/freefall"
   },
@@ -13,88 +13,70 @@
     "name": "opensky",
     "full_name": "saadkamal/opensky",
     "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-    "stars": 3343,
+    "stars": 4961,
     "language": "JavaScript",
     "html_url": "https://github.com/saadkamal/opensky"
-  },
-  {
-    "id": 1492178819,
-    "name": "ACE-Music-V1-Flash",
-    "full_name": "ACE-Music/ACE-Music-V1-Flash",
-    "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-    "stars": 3278,
-    "language": "Python",
-    "html_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
   },
   {
     "id": 1493371032,
     "name": "blood",
     "full_name": "anomalyco/blood",
     "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
-    "stars": 2280,
+    "stars": 2396,
     "language": null,
     "html_url": "https://github.com/anomalyco/blood"
-  },
-  {
-    "id": 1492916537,
-    "name": "cpp-3d-styles",
-    "full_name": "petergpt/cpp-3d-styles",
-    "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
-    "stars": 2126,
-    "language": "C++",
-    "html_url": "https://github.com/petergpt/cpp-3d-styles"
-  },
-  {
-    "id": 1493178280,
-    "name": "hotd0g",
-    "full_name": "lostfnm/hotd0g",
-    "description": null,
-    "stars": 2102,
-    "language": "Objective-C",
-    "html_url": "https://github.com/lostfnm/hotd0g"
   },
   {
     "id": 1497571407,
     "name": "DeskDive",
     "full_name": "lymvista/DeskDive",
-    "description": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-    "stars": 1362,
+    "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+    "stars": 2386,
     "language": "Rust",
     "html_url": "https://github.com/lymvista/DeskDive"
+  },
+  {
+    "id": 1498030094,
+    "name": "humanoit",
+    "full_name": "azakhary/humanoit",
+    "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+    "stars": 1709,
+    "language": "JavaScript",
+    "html_url": "https://github.com/azakhary/humanoit"
+  },
+  {
+    "id": 1499319429,
+    "name": "siri-llm",
+    "full_name": "SirilLM/siri-llm",
+    "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+    "stars": 1675,
+    "language": "JavaScript",
+    "html_url": "https://github.com/SirilLM/siri-llm"
   },
   {
     "id": 1493835409,
     "name": "Facet",
     "full_name": "huami1314/Facet",
     "description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
-    "stars": 1179,
+    "stars": 1277,
     "language": "Swift",
     "html_url": "https://github.com/huami1314/Facet"
   },
   {
-    "id": 1493205784,
-    "name": "awesome-chatgpt-trading",
-    "full_name": "51bodila/awesome-chatgpt-trading",
-    "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
-    "stars": 1154,
-    "language": "Python",
-    "html_url": "https://github.com/51bodila/awesome-chatgpt-trading"
-  },
-  {
-    "id": 1493270971,
-    "name": "Opusetta",
-    "full_name": "ShintoKosei/Opusetta",
-    "description": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
-    "stars": 1036,
-    "language": "Kotlin",
-    "html_url": "https://github.com/ShintoKosei/Opusetta"
+    "id": 1496612577,
+    "name": "opentv",
+    "full_name": "nexu-io/opentv",
+    "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+    "stars": 1139,
+    "language": "TypeScript",
+    "html_url": "https://github.com/nexu-io/opentv"
   },
   {
     "id": 1493660300,
     "name": "GPT-code-video-skills",
     "full_name": "zhenbai123/GPT-code-video-skills",
     "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
-    "stars": 1028,
+    "stars": 1086,
     "language": "Python",
     "html_url": "https://github.com/zhenbai123/GPT-code-video-skills"
   },
@@ -103,43 +85,25 @@
     "name": "nb3-pixel-character-craft",
     "full_name": "cayden970207/nb3-pixel-character-craft",
     "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
-    "stars": 967,
+    "stars": 1085,
     "language": "Python",
     "html_url": "https://github.com/cayden970207/nb3-pixel-character-craft"
-  },
-  {
-    "id": 1498030094,
-    "name": "humanoit",
-    "full_name": "azakhary/humanoit",
-    "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-    "stars": 859,
-    "language": "JavaScript",
-    "html_url": "https://github.com/azakhary/humanoit"
   },
   {
     "id": 1493468849,
     "name": "geminidock",
     "full_name": "hejingzhouai/geminidock",
     "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
-    "stars": 854,
+    "stars": 893,
     "language": "Python",
     "html_url": "https://github.com/hejingzhouai/geminidock"
-  },
-  {
-    "id": 1493158862,
-    "name": "ProcThreeTree",
-    "full_name": "SamG-Coder/ProcThreeTree",
-    "description": null,
-    "stars": 846,
-    "language": "JavaScript",
-    "html_url": "https://github.com/SamG-Coder/ProcThreeTree"
   },
   {
     "id": 1494194672,
     "name": "cloud-lab",
     "full_name": "lovisdotio/cloud-lab",
     "description": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
-    "stars": 837,
+    "stars": 867,
     "language": "JavaScript",
     "html_url": "https://github.com/lovisdotio/cloud-lab"
   },
@@ -148,7 +112,7 @@
     "name": "11charts-app",
     "full_name": "11charts/11charts-app",
     "description": "Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS.",
-    "stars": 834,
+    "stars": 832,
     "language": null,
     "html_url": "https://github.com/11charts/11charts-app"
   },
@@ -157,26 +121,62 @@
     "name": "Plumb",
     "full_name": "Exploit-Garbage/Plumb",
     "description": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
-    "stars": 776,
+    "stars": 823,
     "language": "Python",
     "html_url": "https://github.com/Exploit-Garbage/Plumb"
   },
   {
-    "id": 1492318696,
-    "name": "AI-API-Gateway-Rankings",
-    "full_name": "lmdk321321/AI-API-Gateway-Rankings",
-    "description": "AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT API gateway worldwide · Codex API gateway · Claude Code API relay · AI API gateway comparison · best AI API gateways · AI API provider rankings · third-party AI API providers · LLM API provider comparison ",
-    "stars": 738,
-    "language": "HTML",
-    "html_url": "https://github.com/lmdk321321/AI-API-Gateway-Rankings"
+    "id": 1496311588,
+    "name": "open_solved_jepa",
+    "full_name": "vanwayplus/open_solved_jepa",
+    "description": "Open 'Solved JEPA'",
+    "stars": 762,
+    "language": "Python",
+    "html_url": "https://github.com/vanwayplus/open_solved_jepa"
   },
   {
     "id": 1493713699,
     "name": "agx",
     "full_name": "xsser/agx",
     "description": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
-    "stars": 706,
+    "stars": 742,
     "language": "Python",
     "html_url": "https://github.com/xsser/agx"
+  },
+  {
+    "id": 1495844566,
+    "name": "keytremor",
+    "full_name": "ds-kimi/keytremor",
+    "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
+    "stars": 698,
+    "language": "Python",
+    "html_url": "https://github.com/ds-kimi/keytremor"
+  },
+  {
+    "id": 1498578373,
+    "name": "caramel-2",
+    "full_name": "naklecha/caramel-2",
+    "description": "Caramel-2, a voice model that runs on your MacBook",
+    "stars": 692,
+    "language": "Python",
+    "html_url": "https://github.com/naklecha/caramel-2"
+  },
+  {
+    "id": 1497081023,
+    "name": "car-negotiation-skill",
+    "full_name": "IdentityCop/car-negotiation-skill",
+    "description": null,
+    "stars": 688,
+    "language": null,
+    "html_url": "https://github.com/IdentityCop/car-negotiation-skill"
+  },
+  {
+    "id": 1499845223,
+    "name": "PaperDraw",
+    "full_name": "xzx34/PaperDraw",
+    "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+    "stars": 667,
+    "language": "Python",
+    "html_url": "https://github.com/xzx34/PaperDraw"
   }
 ]
