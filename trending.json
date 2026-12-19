@@ -4,43 +4,52 @@
     "name": "freefall",
     "full_name": "walidboulanouar/freefall",
     "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-    "stars": 26684,
+    "stars": 31062,
     "language": "Python",
     "html_url": "https://github.com/walidboulanouar/freefall"
+  },
+  {
+    "id": 1500835946,
+    "name": "rattle",
+    "full_name": "anthropics/rattle",
+    "description": null,
+    "stars": 10686,
+    "language": "Rust",
+    "html_url": "https://github.com/anthropics/rattle"
   },
   {
     "id": 1496974666,
     "name": "opensky",
     "full_name": "saadkamal/opensky",
     "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-    "stars": 4961,
+    "stars": 5748,
     "language": "JavaScript",
     "html_url": "https://github.com/saadkamal/opensky"
-  },
-  {
-    "id": 1493371032,
-    "name": "blood",
-    "full_name": "anomalyco/blood",
-    "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
-    "stars": 2396,
-    "language": null,
-    "html_url": "https://github.com/anomalyco/blood"
   },
   {
     "id": 1497571407,
     "name": "DeskDive",
     "full_name": "lymvista/DeskDive",
     "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-    "stars": 2386,
+    "stars": 3425,
     "language": "Rust",
     "html_url": "https://github.com/lymvista/DeskDive"
+  },
+  {
+    "id": 1500399727,
+    "name": "NoModem",
+    "full_name": "jonathanmuller/NoModem",
+    "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+    "stars": 2747,
+    "language": "C",
+    "html_url": "https://github.com/jonathanmuller/NoModem"
   },
   {
     "id": 1498030094,
     "name": "humanoit",
     "full_name": "azakhary/humanoit",
     "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-    "stars": 1709,
+    "stars": 2431,
     "language": "JavaScript",
     "html_url": "https://github.com/azakhary/humanoit"
   },
@@ -49,134 +58,125 @@
     "name": "siri-llm",
     "full_name": "SirilLM/siri-llm",
     "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-    "stars": 1675,
+    "stars": 2071,
     "language": "JavaScript",
     "html_url": "https://github.com/SirilLM/siri-llm"
-  },
-  {
-    "id": 1493835409,
-    "name": "Facet",
-    "full_name": "huami1314/Facet",
-    "description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
-    "stars": 1277,
-    "language": "Swift",
-    "html_url": "https://github.com/huami1314/Facet"
   },
   {
     "id": 1496612577,
     "name": "opentv",
     "full_name": "nexu-io/opentv",
     "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
-    "stars": 1139,
+    "stars": 1492,
     "language": "TypeScript",
     "html_url": "https://github.com/nexu-io/opentv"
-  },
-  {
-    "id": 1493660300,
-    "name": "GPT-code-video-skills",
-    "full_name": "zhenbai123/GPT-code-video-skills",
-    "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
-    "stars": 1086,
-    "language": "Python",
-    "html_url": "https://github.com/zhenbai123/GPT-code-video-skills"
   },
   {
     "id": 1494579297,
     "name": "nb3-pixel-character-craft",
     "full_name": "cayden970207/nb3-pixel-character-craft",
     "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
-    "stars": 1085,
+    "stars": 1196,
     "language": "Python",
     "html_url": "https://github.com/cayden970207/nb3-pixel-character-craft"
   },
   {
-    "id": 1493468849,
-    "name": "geminidock",
-    "full_name": "hejingzhouai/geminidock",
-    "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
-    "stars": 893,
-    "language": "Python",
-    "html_url": "https://github.com/hejingzhouai/geminidock"
+    "id": 1501017030,
+    "name": "101-percent-of-astra-6.3",
+    "full_name": "51bodila/101-percent-of-astra-6.3",
+    "description": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+    "stars": 1051,
+    "language": "PowerShell",
+    "html_url": "https://github.com/51bodila/101-percent-of-astra-6.3"
   },
   {
-    "id": 1494194672,
-    "name": "cloud-lab",
-    "full_name": "lovisdotio/cloud-lab",
-    "description": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
-    "stars": 867,
-    "language": "JavaScript",
-    "html_url": "https://github.com/lovisdotio/cloud-lab"
-  },
-  {
-    "id": 1494133523,
-    "name": "11charts-app",
-    "full_name": "11charts/11charts-app",
-    "description": "Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS.",
-    "stars": 832,
+    "id": 1502267087,
+    "name": "uncensored-ai-photo-video-generator",
+    "full_name": "stefaniaeth2/uncensored-ai-photo-video-generator",
+    "description": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
+    "stars": 960,
     "language": null,
-    "html_url": "https://github.com/11charts/11charts-app"
+    "html_url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator"
   },
   {
-    "id": 1493860624,
-    "name": "Plumb",
-    "full_name": "Exploit-Garbage/Plumb",
-    "description": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
-    "stars": 823,
+    "id": 1497848432,
+    "name": "AgeBloom",
+    "full_name": "MURAD135/AgeBloom",
+    "description": "A multilingual age calculator with a live counter, birthday countdown and four calendars. Runs locally in your browser.",
+    "stars": 954,
+    "language": "HTML",
+    "html_url": "https://github.com/MURAD135/AgeBloom"
+  },
+  {
+    "id": 1499238862,
+    "name": "blender-anything",
+    "full_name": "TiElixir/blender-anything",
+    "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+    "stars": 910,
     "language": "Python",
-    "html_url": "https://github.com/Exploit-Garbage/Plumb"
+    "html_url": "https://github.com/TiElixir/blender-anything"
   },
   {
-    "id": 1496311588,
-    "name": "open_solved_jepa",
-    "full_name": "vanwayplus/open_solved_jepa",
-    "description": "Open 'Solved JEPA'",
-    "stars": 762,
-    "language": "Python",
-    "html_url": "https://github.com/vanwayplus/open_solved_jepa"
-  },
-  {
-    "id": 1493713699,
-    "name": "agx",
-    "full_name": "xsser/agx",
-    "description": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
-    "stars": 742,
-    "language": "Python",
-    "html_url": "https://github.com/xsser/agx"
-  },
-  {
-    "id": 1495844566,
-    "name": "keytremor",
-    "full_name": "ds-kimi/keytremor",
-    "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
-    "stars": 698,
-    "language": "Python",
-    "html_url": "https://github.com/ds-kimi/keytremor"
-  },
-  {
-    "id": 1498578373,
-    "name": "caramel-2",
-    "full_name": "naklecha/caramel-2",
-    "description": "Caramel-2, a voice model that runs on your MacBook",
-    "stars": 692,
-    "language": "Python",
-    "html_url": "https://github.com/naklecha/caramel-2"
-  },
-  {
-    "id": 1497081023,
-    "name": "car-negotiation-skill",
-    "full_name": "IdentityCop/car-negotiation-skill",
-    "description": null,
-    "stars": 688,
-    "language": null,
-    "html_url": "https://github.com/IdentityCop/car-negotiation-skill"
+    "id": 1498891528,
+    "name": "MacOverseas",
+    "full_name": "yushu-ing/MacOverseas",
+    "description": "【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日本語 / English）",
+    "stars": 892,
+    "language": "Swift",
+    "html_url": "https://github.com/yushu-ing/MacOverseas"
   },
   {
     "id": 1499845223,
     "name": "PaperDraw",
     "full_name": "xzx34/PaperDraw",
     "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
-    "stars": 667,
+    "stars": 890,
     "language": "Python",
     "html_url": "https://github.com/xzx34/PaperDraw"
+  },
+  {
+    "id": 1496311588,
+    "name": "open_solved_jepa",
+    "full_name": "vanwayplus/open_solved_jepa",
+    "description": "Open 'Solved JEPA'",
+    "stars": 857,
+    "language": "Python",
+    "html_url": "https://github.com/vanwayplus/open_solved_jepa"
+  },
+  {
+    "id": 1500150563,
+    "name": "divemakeup",
+    "full_name": "web-casa/divemakeup",
+    "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+    "stars": 789,
+    "language": "Go",
+    "html_url": "https://github.com/web-casa/divemakeup"
+  },
+  {
+    "id": 1498974460,
+    "name": "AI-IAM",
+    "full_name": "huizhi-ai/AI-IAM",
+    "description": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+    "stars": 765,
+    "language": "Java",
+    "html_url": "https://github.com/huizhi-ai/AI-IAM"
+  },
+  {
+    "id": 1498578373,
+    "name": "caramel-2",
+    "full_name": "naklecha/caramel-2",
+    "description": "Caramel-2, a voice model that runs on your MacBook",
+    "stars": 759,
+    "language": "Python",
+    "html_url": "https://github.com/naklecha/caramel-2"
+  },
+  {
+    "id": 1495995018,
+    "name": "ai-best-video-tool",
+    "full_name": "IA-pour-adultes/ai-best-video-tool",
+    "description": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git",
+    "stars": 755,
+    "language": null,
+    "html_url": "https://github.com/IA-pour-adultes/ai-best-video-tool"
   }
 ]
