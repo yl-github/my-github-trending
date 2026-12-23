@@ -4,7 +4,7 @@
     "name": "rattle",
     "full_name": "anthropics/rattle",
     "description": null,
-    "stars": 30202,
+    "stars": 31683,
     "language": "Rust",
     "html_url": "https://github.com/anthropics/rattle"
   },
@@ -13,7 +13,7 @@
     "name": "mitnc",
     "full_name": "the-shop/mitnc",
     "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-    "stars": 20213,
+    "stars": 22342,
     "language": null,
     "html_url": "https://github.com/the-shop/mitnc"
   },
@@ -22,52 +22,34 @@
     "name": "NoModem",
     "full_name": "jonathanmuller/NoModem",
     "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-    "stars": 9818,
+    "stars": 10673,
     "language": "C",
     "html_url": "https://github.com/jonathanmuller/NoModem"
-  },
-  {
-    "id": 1499332805,
-    "name": "OPPO-Pad-Mini-macOS-Release",
-    "full_name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-    "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
-    "stars": 2940,
-    "language": "C++",
-    "html_url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release"
   },
   {
     "id": 1502548912,
     "name": "bob",
     "full_name": "Bndrwe/bob",
-    "description": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
-    "stars": 2883,
+    "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
+    "stars": 3141,
     "language": "Python",
     "html_url": "https://github.com/Bndrwe/bob"
   },
   {
-    "id": 1499319429,
-    "name": "siri-llm",
-    "full_name": "SirilLM/siri-llm",
-    "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-    "stars": 2542,
-    "language": "JavaScript",
-    "html_url": "https://github.com/SirilLM/siri-llm"
-  },
-  {
-    "id": 1499823223,
-    "name": "swarmholler",
-    "full_name": "emberian/swarmholler",
-    "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
-    "stars": 2319,
+    "id": 1505220364,
+    "name": "open-ui",
+    "full_name": "21ar/open-ui",
+    "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+    "stars": 2832,
     "language": "Python",
-    "html_url": "https://github.com/emberian/swarmholler"
+    "html_url": "https://github.com/21ar/open-ui"
   },
   {
     "id": 1501091344,
     "name": "Anime-AI-Image-Video-Generator",
     "full_name": "julianpatrick73/Anime-AI-Image-Video-Generator",
     "description": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
-    "stars": 2226,
+    "stars": 2237,
     "language": "Python",
     "html_url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator"
   },
@@ -76,25 +58,16 @@
     "name": "3uFPSync",
     "full_name": "khanhduytran0/3uFPSync",
     "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
-    "stars": 2002,
+    "stars": 2052,
     "language": "Python",
     "html_url": "https://github.com/khanhduytran0/3uFPSync"
-  },
-  {
-    "id": 1499238862,
-    "name": "blender-anything",
-    "full_name": "TiElixir/blender-anything",
-    "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-    "stars": 1881,
-    "language": "Python",
-    "html_url": "https://github.com/TiElixir/blender-anything"
   },
   {
     "id": 1503702522,
     "name": "pretrain-index",
     "full_name": "Sudhendra/pretrain-index",
     "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-    "stars": 1686,
+    "stars": 1738,
     "language": "TypeScript",
     "html_url": "https://github.com/Sudhendra/pretrain-index"
   },
@@ -103,7 +76,7 @@
     "name": "101-percent-of-astra-6.3",
     "full_name": "51bodila/101-percent-of-astra-6.3",
     "description": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
-    "stars": 1516,
+    "stars": 1546,
     "language": "PowerShell",
     "html_url": "https://github.com/51bodila/101-percent-of-astra-6.3"
   },
@@ -112,18 +85,27 @@
     "name": "uncensored-ai-photo-video-generator",
     "full_name": "stefaniaeth2/uncensored-ai-photo-video-generator",
     "description": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
-    "stars": 1448,
+    "stars": 1447,
     "language": null,
     "html_url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator"
   },
   {
-    "id": 1498891528,
-    "name": "MacOverseas",
-    "full_name": "yushu-ing/MacOverseas",
-    "description": "【Mac解锁助手 / MacOverseas】原生 macOS 跨区解锁与 AI 伴侣：一键解锁 Apple 智能 / Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理 · Unlock Apple Intelligence, Any AI for Siri, Apple News & Global Maps on Mac (Liquid Glass · 中文/日本語/EN)",
-    "stars": 1310,
-    "language": "Swift",
-    "html_url": "https://github.com/yushu-ing/MacOverseas"
+    "id": 1503565304,
+    "name": "opentick",
+    "full_name": "RitOnchain/opentick",
+    "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+    "stars": 1368,
+    "language": "HTML",
+    "html_url": "https://github.com/RitOnchain/opentick"
+  },
+  {
+    "id": 1500150563,
+    "name": "divemakeup",
+    "full_name": "web-casa/divemakeup",
+    "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+    "stars": 1353,
+    "language": "Go",
+    "html_url": "https://github.com/web-casa/divemakeup"
   },
   {
     "id": 1501058831,
@@ -135,15 +117,6 @@
     "html_url": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator"
   },
   {
-    "id": 1500150563,
-    "name": "divemakeup",
-    "full_name": "web-casa/divemakeup",
-    "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
-    "stars": 1302,
-    "language": "Go",
-    "html_url": "https://github.com/web-casa/divemakeup"
-  },
-  {
     "id": 1501052455,
     "name": "AI-Waifu-Generator",
     "full_name": "arkanapatrick/AI-Waifu-Generator",
@@ -153,30 +126,57 @@
     "html_url": "https://github.com/arkanapatrick/AI-Waifu-Generator"
   },
   {
-    "id": 1503565304,
-    "name": "opentick",
-    "full_name": "RitOnchain/opentick",
-    "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
-    "stars": 1275,
-    "language": "HTML",
-    "html_url": "https://github.com/RitOnchain/opentick"
+    "id": 1505450793,
+    "name": "ChipCell",
+    "full_name": "whstudio123/ChipCell",
+    "description": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
+    "stars": 972,
+    "language": "C",
+    "html_url": "https://github.com/whstudio123/ChipCell"
   },
   {
-    "id": 1499845223,
-    "name": "PaperDraw",
-    "full_name": "xzx34/PaperDraw",
-    "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
-    "stars": 1061,
-    "language": "Python",
-    "html_url": "https://github.com/xzx34/PaperDraw"
+    "id": 1503632356,
+    "name": "3uFPSync-iOS",
+    "full_name": "soci-art/3uFPSync-iOS",
+    "description": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopback.",
+    "stars": 958,
+    "language": "Swift",
+    "html_url": "https://github.com/soci-art/3uFPSync-iOS"
   },
   {
-    "id": 1499377149,
-    "name": "lowb",
-    "full_name": "xuliang2024/lowb",
-    "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
-    "stars": 905,
-    "language": "TypeScript",
-    "html_url": "https://github.com/xuliang2024/lowb"
+    "id": 1504282385,
+    "name": "robotic",
+    "full_name": "LEXUGE/robotic",
+    "description": "Block known Anthropic source networks",
+    "stars": 862,
+    "language": null,
+    "html_url": "https://github.com/LEXUGE/robotic"
+  },
+  {
+    "id": 1504593201,
+    "name": "skyphone",
+    "full_name": "qybaihe/skyphone",
+    "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+    "stars": 831,
+    "language": "Rust",
+    "html_url": "https://github.com/qybaihe/skyphone"
+  },
+  {
+    "id": 1500215143,
+    "name": "AnyDive",
+    "full_name": "jd-opensource/AnyDive",
+    "description": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
+    "stars": 748,
+    "language": "JavaScript",
+    "html_url": "https://github.com/jd-opensource/AnyDive"
+  },
+  {
+    "id": 1502681567,
+    "name": "phonelink",
+    "full_name": "shellus/phonelink",
+    "description": "用闲置安卓机在浏览器里接打电话、收发短信、切换 BeeSIM。Self-hosted Android calls and SMS over WebRTC.",
+    "stars": 722,
+    "language": "Java",
+    "html_url": "https://github.com/shellus/phonelink"
   }
 ]
