@@ -1,64 +1,46 @@
 [
   {
-    "id": 1500835946,
-    "name": "rattle",
-    "full_name": "anthropics/rattle",
-    "description": null,
-    "stars": 31683,
-    "language": "Rust",
-    "html_url": "https://github.com/anthropics/rattle"
-  },
-  {
     "id": 1503277210,
     "name": "mitnc",
     "full_name": "the-shop/mitnc",
     "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-    "stars": 22342,
+    "stars": 23603,
     "language": null,
     "html_url": "https://github.com/the-shop/mitnc"
-  },
-  {
-    "id": 1500399727,
-    "name": "NoModem",
-    "full_name": "jonathanmuller/NoModem",
-    "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-    "stars": 10673,
-    "language": "C",
-    "html_url": "https://github.com/jonathanmuller/NoModem"
-  },
-  {
-    "id": 1502548912,
-    "name": "bob",
-    "full_name": "Bndrwe/bob",
-    "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
-    "stars": 3141,
-    "language": "Python",
-    "html_url": "https://github.com/Bndrwe/bob"
   },
   {
     "id": 1505220364,
     "name": "open-ui",
     "full_name": "21ar/open-ui",
     "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
-    "stars": 2832,
+    "stars": 3727,
     "language": "Python",
     "html_url": "https://github.com/21ar/open-ui"
   },
   {
-    "id": 1501091344,
-    "name": "Anime-AI-Image-Video-Generator",
-    "full_name": "julianpatrick73/Anime-AI-Image-Video-Generator",
-    "description": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
-    "stars": 2237,
+    "id": 1502548912,
+    "name": "bob",
+    "full_name": "Bndrwe/bob",
+    "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
+    "stars": 3561,
     "language": "Python",
-    "html_url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator"
+    "html_url": "https://github.com/Bndrwe/bob"
+  },
+  {
+    "id": 1503764845,
+    "name": "skyfall",
+    "full_name": "PycKamil/skyfall",
+    "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+    "stars": 2108,
+    "language": "Swift",
+    "html_url": "https://github.com/PycKamil/skyfall"
   },
   {
     "id": 1503106147,
     "name": "3uFPSync",
     "full_name": "khanhduytran0/3uFPSync",
     "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
-    "stars": 2052,
+    "stars": 2094,
     "language": "Python",
     "html_url": "https://github.com/khanhduytran0/3uFPSync"
   },
@@ -67,79 +49,43 @@
     "name": "pretrain-index",
     "full_name": "Sudhendra/pretrain-index",
     "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-    "stars": 1738,
+    "stars": 1777,
     "language": "TypeScript",
     "html_url": "https://github.com/Sudhendra/pretrain-index"
-  },
-  {
-    "id": 1501017030,
-    "name": "101-percent-of-astra-6.3",
-    "full_name": "51bodila/101-percent-of-astra-6.3",
-    "description": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
-    "stars": 1546,
-    "language": "PowerShell",
-    "html_url": "https://github.com/51bodila/101-percent-of-astra-6.3"
-  },
-  {
-    "id": 1502267087,
-    "name": "uncensored-ai-photo-video-generator",
-    "full_name": "stefaniaeth2/uncensored-ai-photo-video-generator",
-    "description": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
-    "stars": 1447,
-    "language": null,
-    "html_url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator"
   },
   {
     "id": 1503565304,
     "name": "opentick",
     "full_name": "RitOnchain/opentick",
     "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
-    "stars": 1368,
+    "stars": 1477,
     "language": "HTML",
     "html_url": "https://github.com/RitOnchain/opentick"
-  },
-  {
-    "id": 1500150563,
-    "name": "divemakeup",
-    "full_name": "web-casa/divemakeup",
-    "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
-    "stars": 1353,
-    "language": "Go",
-    "html_url": "https://github.com/web-casa/divemakeup"
-  },
-  {
-    "id": 1501058831,
-    "name": "AI-Futa-Manhwa-Generator",
-    "full_name": "erlansandi76/AI-Futa-Manhwa-Generator",
-    "description": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn",
-    "stars": 1302,
-    "language": "Python",
-    "html_url": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator"
-  },
-  {
-    "id": 1501052455,
-    "name": "AI-Waifu-Generator",
-    "full_name": "arkanapatrick/AI-Waifu-Generator",
-    "description": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
-    "stars": 1296,
-    "language": "Python",
-    "html_url": "https://github.com/arkanapatrick/AI-Waifu-Generator"
   },
   {
     "id": 1505450793,
     "name": "ChipCell",
     "full_name": "whstudio123/ChipCell",
     "description": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
-    "stars": 972,
+    "stars": 1088,
     "language": "C",
     "html_url": "https://github.com/whstudio123/ChipCell"
+  },
+  {
+    "id": 1504593201,
+    "name": "skyphone",
+    "full_name": "qybaihe/skyphone",
+    "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+    "stars": 999,
+    "language": "Rust",
+    "html_url": "https://github.com/qybaihe/skyphone"
   },
   {
     "id": 1503632356,
     "name": "3uFPSync-iOS",
     "full_name": "soci-art/3uFPSync-iOS",
     "description": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopback.",
-    "stars": 958,
+    "stars": 977,
     "language": "Swift",
     "html_url": "https://github.com/soci-art/3uFPSync-iOS"
   },
@@ -148,35 +94,89 @@
     "name": "robotic",
     "full_name": "LEXUGE/robotic",
     "description": "Block known Anthropic source networks",
-    "stars": 862,
+    "stars": 876,
     "language": null,
     "html_url": "https://github.com/LEXUGE/robotic"
-  },
-  {
-    "id": 1504593201,
-    "name": "skyphone",
-    "full_name": "qybaihe/skyphone",
-    "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
-    "stars": 831,
-    "language": "Rust",
-    "html_url": "https://github.com/qybaihe/skyphone"
-  },
-  {
-    "id": 1500215143,
-    "name": "AnyDive",
-    "full_name": "jd-opensource/AnyDive",
-    "description": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
-    "stars": 748,
-    "language": "JavaScript",
-    "html_url": "https://github.com/jd-opensource/AnyDive"
   },
   {
     "id": 1502681567,
     "name": "phonelink",
     "full_name": "shellus/phonelink",
-    "description": "用闲置安卓机在浏览器里接打电话、收发短信、切换 BeeSIM。Self-hosted Android calls and SMS over WebRTC.",
-    "stars": 722,
+    "description": "把备用安卓机变成主力机里的第二部手机：客户端锁屏来电与网页双向通话、收发短信、远程切换 eSIM。Self-hosted Android calls, SMS & eSIM switching over WebRTC.",
+    "stars": 773,
     "language": "Java",
     "html_url": "https://github.com/shellus/phonelink"
+  },
+  {
+    "id": 1502197773,
+    "name": "ZDTaichu5.1-4B",
+    "full_name": "Taichu-AI/ZDTaichu5.1-4B",
+    "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+    "stars": 763,
+    "language": "Python",
+    "html_url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B"
+  },
+  {
+    "id": 1509043288,
+    "name": "Lossless-Scaling-Desktop",
+    "full_name": "southforemancrack/Lossless-Scaling-Desktop",
+    "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+    "stars": 728,
+    "language": "HTML",
+    "html_url": "https://github.com/southforemancrack/Lossless-Scaling-Desktop"
+  },
+  {
+    "id": 1501384245,
+    "name": "artex-arsenal-kit",
+    "full_name": "JoasASantos/artex-arsenal-kit",
+    "description": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
+    "stars": 704,
+    "language": "Python",
+    "html_url": "https://github.com/JoasASantos/artex-arsenal-kit"
+  },
+  {
+    "id": 1501907226,
+    "name": "WinRAR-Archive-Fix-Helper-v2.0.1",
+    "full_name": "nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1",
+    "description": "Open-source Windows helper & patch utility fixing archive extraction hangs, long path errors, and CLI workflow bugs in WinRAR",
+    "stars": 650,
+    "language": null,
+    "html_url": "https://github.com/nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1"
+  },
+  {
+    "id": 1501796371,
+    "name": "Global-AI-API-Gateway-Rankings",
+    "full_name": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+    "description": "关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法 · 全球AI中转站排行榜 · 海外AI中转站推荐 · 国内好用的AI中转站 · ",
+    "stars": 632,
+    "language": null,
+    "html_url": "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings"
+  },
+  {
+    "id": 1504098154,
+    "name": "Rustyrar",
+    "full_name": "Sujalx77/Rustyrar",
+    "description": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2",
+    "stars": 556,
+    "language": "Rust",
+    "html_url": "https://github.com/Sujalx77/Rustyrar"
+  },
+  {
+    "id": 1504807038,
+    "name": "NemesIIS-Mitigation",
+    "full_name": "cicinauramaya/NemesIIS-Mitigation",
+    "description": "Automated mitigation, hardening, and remediation tool to protect Microsoft IIS and ASP.NET servers against the NemesIIS (CVE-2026-142748) RCE vulnerability.",
+    "stars": 555,
+    "language": null,
+    "html_url": "https://github.com/cicinauramaya/NemesIIS-Mitigation"
+  },
+  {
+    "id": 1504335604,
+    "name": "piratecontextprotocol",
+    "full_name": "thom-heinrich/piratecontextprotocol",
+    "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do.",
+    "stars": 551,
+    "language": "Python",
+    "html_url": "https://github.com/thom-heinrich/piratecontextprotocol"
   }
 ]
